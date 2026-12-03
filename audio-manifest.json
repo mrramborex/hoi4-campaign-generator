@@ -1,0 +1,1248 @@
+{
+  "version": 1,
+  "notes": "Phase 23C.49: 3 newly reviewed 1945 Swedish vocal field-recording fragments, with individual Wikimedia Commons pages confirming performer, exact recording date, durations and CC0 licensing. Short excerpts, not full songs. 232 distinct audio URLs, 261 playlist entries, 65/65 stations. Streaming untested; expanded candidate research continues separately. Dev only.",
+  "stations": {
+    "United States": [
+      {
+        "title": "'Joe Turner Blues' Medley — LOC complete recording",
+        "src": "audio/tobs-full-joe-turner-blues.mp3"
+      },
+      {
+        "title": "12th Street Rag — LOC complete recording",
+        "src": "audio/tobs-full-12th-street-rag.mp3"
+      },
+      {
+        "title": "A Classical Spasm — LOC complete recording",
+        "src": "audio/tobs-full-classical-spasm.mp3"
+      },
+      {
+        "title": "A Rag-Time Episode — LOC complete recording",
+        "src": "audio/tobs-full-rag-time-episode.mp3"
+      },
+      {
+        "title": "After You've Gone — LOC complete recording",
+        "src": "audio/tobs-full-after-youve-gone.mp3"
+      },
+      {
+        "title": "Anchors Aweigh — U.S. Navy Band · original 1929 recording",
+        "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Anchors%20Aweigh%2C%201929%20recording.oga"
+      },
+      {
+        "title": "Semper Fidelis March — U.S. Navy Band · modern performance of 1888 march",
+        "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Semper%20Fidelis%20March%20-%20U.S.%20Navy%20Band.ogg"
+      },
+      {
+        "title": "The Stars and Stripes Forever — U.S. Navy Band · modern performance of 1896 march",
+        "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/The%20Stars%20and%20Stripes%20Forever%20-%20U.S.%20Navy%20Band.ogg"
+      },
+      {
+        "title": "The Fairest of the Fair — U.S. Navy Band · modern performance of 1908 march",
+        "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/The%20Fairest%20of%20the%20Fair.ogg"
+      },
+      {
+        "title": "The New Colonial March — U.S. Navy Band · modern performance of 1914 march",
+        "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/The%20New%20Colonial%20March.ogg"
+      },
+      {
+        "title": "March Grandioso — U.S. Navy Band · modern performance of 1901 march",
+        "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/March%20Grandioso.ogg"
+      },
+      {
+        "title": "Florentiner March — U.S. Navy Band · modern performance of 1907 march",
+        "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Florentiner%20March.ogg"
+      },
+      {
+        "title": "National Emblem March — U.S. Naval Academy Band · modern performance of 1902 march",
+        "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Edwin%20Eugene%20Bagley's%20%22National%20Emblem%22%20played%20by%20the%20U.S.%20Naval%20Academy%20Band.mp3"
+      },
+      {
+        "title": "Eternal Father, Strong to Save — U.S. Navy Band · instrumental hymn",
+        "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Eternal%20Father%2C%20Strong%20to%20Save%20(instrumental).ogg"
+      },
+      {
+        "title": "America the Beautiful — U.S. Navy Band · modern performance of 1910 song",
+        "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/%22America%20the%20Beautiful%22%2C%20performed%20by%20the%20United%20States%20Navy%20Band.oga"
+      },
+      {
+        "title": "American Patrol — Glenn Miller · original wartime performance (before Dec 1944)",
+        "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Meacham's%20%22American%20Patrol%22%2C%20performed%20by%20Glenn%20Miller.oga"
+      },
+      {
+        "title": "Anchors Aweigh — Glenn Miller · original wartime performance (before Dec 1944)",
+        "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/%22Anchors%20Aweigh%22%2C%20performed%20by%20Glenn%20Miller.mp3"
+      },
+      {
+        "title": "The Star-Spangled Banner — Fred Waring and His Pennsylvanians · 1942 recording",
+        "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Star-spangled%20banner.ogg"
+      },
+      {
+        "title": "The Star-Spangled Banner — archival circa-1940s recording",
+        "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/The%20Star-Spangled%20Banner%20(ca.%201940's).ogg"
+      },
+      {
+        "title": "Duckworth Chant — 1944 wartime V-Disc · military cadence (not a song)",
+        "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/V%20disc%201944%20duckworth%20chant.ogg"
+      },
+      {
+        "title": "All the Things You Are — Artie Shaw & Helen Forrest · 1940 recording",
+        "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/ArtieShawVhelenForest-AllTheThingsYouAre1940.ogg"
+      },
+      {
+        "title": "I Hear a Rhapsody — Artie Shaw & Helen Forrest · 1941 recording",
+        "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/ArtieShawVhelenForest-IHearARhapsody1941.ogg"
+      },
+      {
+        "title": "This Time the Dream's on Me — Artie Shaw & Helen Forrest · 1941 recording",
+        "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/ArtieShawVhelenForest-ThisTimeTheDreamsOnMe1941.ogg"
+      },
+      {
+        "title": "Gloomy Sunday — Artie Shaw & Pauline Byrne · 1940 recording",
+        "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/ArtieShawVpaulineBryne-GloomySunday1940.ogg"
+      },
+      {
+        "title": "Persian Dance from Khovanshchina — Howard Barlow / Firestone Symphony · 1944 V-Disc",
+        "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/PDP-CH%20-%20Howard%20Barlow%20and%20the%20Firestone%20Symphony%20Orchestra%20-%20Khovanshchina%20-%20Persian%20Dance%20-%20Modest%20Mussorgsky%20-%20Vdisc-247b-vp677.flac"
+      },
+      {
+        "title": "Over There — Billy Murray · 1917 · Library of Congress",
+        "src": "https://tile.loc.gov/storage-services/public/navcc/ihas-100010567/ihas-100010567.mp3"
+      }
+    ],
+    "United Kingdom": [
+      {
+        "title": "A Bowl of Roses — LOC historical recording",
+        "src": "audio/tobs-international-131863.mp3"
+      },
+      {
+        "title": "A Child's Song — LOC historical recording",
+        "src": "audio/tobs-international-259778.mp3"
+      },
+      {
+        "title": "A Farewell — LOC full recording",
+        "src": "audio/tobs-major-batch2-259782.mp3"
+      },
+      {
+        "title": "A Little Bit of Heaven — LOC full recording",
+        "src": "audio/tobs-major-batch2-12879.mp3"
+      },
+      {
+        "title": "It's a Long, Long Way to Tipperary — McCormack ensemble (1914) — complete historical recording",
+        "src": "audio/tobs-uk-tipperary-11634.mp3"
+      },
+      {
+        "title": "It's a Long, Long Way to Tipperary — American Quartet (1914) — complete historical recording",
+        "src": "audio/tobs-uk-tipperary-11094.mp3"
+      },
+      {
+        "title": "Irish tune from County Derry — Victor Concert Orchestra (1915-10-26)",
+        "src": "https://data.labs.loc.gov/jukebox/audio/jukebox-15133_1.mp3"
+      },
+      {
+        "title": "Father O'Flynn — William F. Hooley (1905-04-27)",
+        "src": "https://data.labs.loc.gov/jukebox/audio/jukebox-121635_1.mp3"
+      },
+      {
+        "title": "Irish jigs medley — Tom Ennis (1917-04-07)",
+        "src": "https://data.labs.loc.gov/jukebox/audio/jukebox-22862_1.mp3"
+      },
+      {
+        "title": "Colonel Bogey March — U.S. Navy Band · modern performance (1914 composition)",
+        "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Colonel%20Bogey.mp3"
+      },
+      {
+        "title": "Auld Lang Syne — U.S. Navy Band · 1997 performance of traditional Scottish song",
+        "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Auld%20Lang%20Syne%20-%20U.S.%20Navy%20Band.ogg"
+      },
+      {
+        "title": "Roast Beef of Old England — U.S. Navy Band · historical British song",
+        "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Roast%20Beef%20of%20England.ogg"
+      },
+      {
+        "title": "Handel Water Music: Air and Bourrée — Hallé Orchestra, Malcolm Sargent · 1942 archival disc",
+        "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/PDP-CH%20-%20The%20Hall%C3%A9%20-%20Malcolm%20Sargent%20-%20Water%20Music%2C%20HWV%20348-350%20-%20Suite%20in%20F%20major%2C%20HWV%20348%20-%20Air%2C%20Bourr%C3%A9e%20-%20Handel%20-%20Harty%20-%20Hmv-c3306-2er623.flac"
+      },
+      {
+        "title": "Handel Water Music: Allegro deciso — Hallé Orchestra, Malcolm Sargent · 1942 archival disc",
+        "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/PDP-CH%20-%20The%20Hall%C3%A9%20-%20Malcolm%20Sargent%20-%20Water%20Music%2C%20HWV%20348-350%20-%20Suite%20in%20F%20major%2C%20HWV%20348%20-%20Allegro%20deciso%20-%20Handel%20-%20Harty%20-%20Hmv-c3307-2er625.flac"
+      },
+      {
+        "title": "Handel Water Music: Allegro, Air — Hallé Orchestra, Malcolm Sargent · 1942 archival disc",
+        "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/PDP-CH%20-%20The%20Hall%C3%A9%20-%20Malcolm%20Sargent%20-%20Water%20Music%2C%20HWV%20348-350%20-%20Suite%20in%20F%20major%2C%20HWV%20348%20-%20Allegro%2C%20Air%20-%20Handel%20-%20Harty%20-%20Hmv-c3306-2er622.flac"
+      },
+      {
+        "title": "Handel Water Music: Hornpipe, Andante — Hallé Orchestra, Malcolm Sargent · 1942 archival disc",
+        "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/PDP-CH%20-%20The%20Hall%C3%A9%20-%20Malcolm%20Sargent%20-%20Water%20Music%2C%20HWV%20348-350%20-%20Suite%20in%20F%20major%2C%20HWV%20348%20-%20Hornpipe%2C%20Andante%20espressivo%20-%20Handel%20-%20Harty%20-%20Hmv-c3307-2er624.flac"
+      }
+    ],
+    "France": [
+      {
+        "title": "Adieu, notre petite table — LOC historical recording",
+        "src": "audio/tobs-international-127011.mp3"
+      },
+      {
+        "title": "Air de Lia — LOC historical recording",
+        "src": "audio/tobs-international-129652.mp3"
+      },
+      {
+        "title": "Ah! fuyez, douce image — LOC full recording",
+        "src": "audio/tobs-major-batch2-131294.mp3"
+      },
+      {
+        "title": "Au fond du temple saint — LOC full recording",
+        "src": "audio/tobs-major-batch2-131400.mp3"
+      },
+      {
+        "title": "La Marseillaise — Emilio de Gogorza and Carlos Francisco — original historical recording",
+        "src": "audio/tobs-international-batch3-121062.mp3"
+      }
+    ],
+    "Germany": [
+      {
+        "title": "Aus der Jugendzeit — LOC historical recording",
+        "src": "audio/tobs-international-213054.mp3"
+      },
+      {
+        "title": "Bärbchen — LOC historical recording",
+        "src": "audio/tobs-international-127819.mp3"
+      },
+      {
+        "title": "Der Tannenbaum — LOC full recording",
+        "src": "audio/tobs-major-batch2-122801.mp3"
+      },
+      {
+        "title": "Der Tod und das Mädchen — LOC full recording",
+        "src": "audio/tobs-major-batch2-125293.mp3"
+      },
+      {
+        "title": "Deutschland über alles — Carl Schlegel — original historical recording",
+        "src": "audio/tobs-international-batch3-187660.mp3"
+      }
+    ],
+    "Italy": [
+      {
+        "title": "A tanto amor — LOC historical recording",
+        "src": "audio/tobs-international-28011.mp3"
+      },
+      {
+        "title": "Abbietta zingara — LOC historical recording",
+        "src": "audio/tobs-international-187534.mp3"
+      },
+      {
+        "title": "Addio del passato — LOC full recording",
+        "src": "audio/tobs-major-batch2-134548.mp3"
+      },
+      {
+        "title": "Ah! non credea mirarti — LOC full recording",
+        "src": "audio/tobs-major-batch2-24085.mp3"
+      },
+      {
+        "title": "Il Canto degli Italiani — U.S. Navy Band · modern long instrumental (1847 composition)",
+        "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/National%20anthem%20of%20Italy%20-%20U.S.%20Navy%20Band%20(long%20version).ogg"
+      },
+      {
+        "title": "Marcia Reale — Kingdom of Italy royal march · historical recording, exact date and performer unspecified",
+        "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Marcia%20Reale.ogg"
+      }
+    ],
+    "Soviet Union": [
+      {
+        "title": "Eugene Onegin — Aria — LOC historical recording",
+        "src": "audio/tobs-international-122060.mp3"
+      },
+      {
+        "title": "Douchechka devitza — LOC historical recording",
+        "src": "audio/tobs-international-16142.mp3"
+      },
+      {
+        "title": "Oi kasala mene mati — LOC full recording",
+        "src": "audio/tobs-major-batch2-16147.mp3"
+      },
+      {
+        "title": "Song of the Volga Boatmen — LOC full recording",
+        "src": "audio/tobs-major-batch2-41296.mp3"
+      }
+    ],
+    "Japan": [
+      {
+        "title": "Gunkan kōshinkyoku (Warship March) — Fumiko Nōsho · original 1913 recording",
+        "src": "audio/tobs-japan-gunkan-1913.ogg"
+      },
+      {
+        "title": "Teki wa Ikuman — Nōsho Benjirō historical performance",
+        "src": "audio/tobs-japan-teki-wa-ikuman.ogg"
+      },
+      {
+        "title": "Kimi ga Yo — Toyama Army School Military Band · original November 1930 recording",
+        "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Kimi%20ga%20Yo%201930.ogg"
+      },
+      {
+        "title": "Kimigayo — historical vocal performance · original 1930 recording",
+        "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Kimigayo%20vocal%201930.ogg"
+      },
+      {
+        "title": "Roei no Uta (Field Encampment Song) — Columbia Orchestra · original 1937 recording",
+        "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Roei%20No%20Uta.ogg"
+      },
+      {
+        "title": "Yuki no Shingun (Snow March) — Toyama Army School Military Band · original 1937 recording",
+        "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Yuki%2BNo%2BShingun.ogg"
+      },
+      {
+        "title": "Kimigayo — historical 1940 recording",
+        "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Kimigayo%201940.opus"
+      },
+      {
+        "title": "Umi Yukaba — historical Japanese patriotic song performance",
+        "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Umi%20Yukaba.ogg"
+      },
+      {
+        "title": "Gunkan kōshinkyoku — alternate Japanese naval march recording",
+        "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/01%20%E8%BB%8D%E8%89%A6%E8%A1%8C%E9%80%B2%E6%9B%B2.ogg"
+      },
+      {
+        "title": "Bunretsu Kōshinkyoku — Japanese military march recording",
+        "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/1-01%20%E5%88%86%E5%88%97%E8%A1%8C%E9%80%B2%E6%9B%B2.ogg"
+      },
+      {
+        "title": "Genkō — Japanese historical music recording",
+        "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Genk%C5%8D.ogg"
+      },
+      {
+        "title": "Shikanotoone — Japanese traditional performance",
+        "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Shikanotoone.ogg"
+      },
+      {
+        "title": "Jugemu — Tachibanaya Kakitsu II · historical rakugo spoken performance",
+        "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Jugemu%20performed%20by%20Tachibanaya%20Kakitsu%20II.oga"
+      },
+      {
+        "title": "Ha-uta Umenimo Haru — traditional Japanese song · original 1931 recording",
+        "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Ha-uta%20Umenimo%20haru%20(1931).ogg"
+      }
+    ],
+    "Poland": [
+      {
+        "title": "Ulan (Pieśń Narodowa) — 1916 Polish historical folk performance",
+        "src": "audio/tobs-poland-ulan-1916.mp3"
+      },
+      {
+        "title": "Krakowiak — original 1911 recording",
+        "src": "audio/tobs-minors-batch4-130659.mp3"
+      },
+      {
+        "title": "Mazur — historical 1911 performance",
+        "src": "audio/tobs-c15-130630.mp3"
+      },
+      {
+        "title": "Polonez Pozegnanie Ojczyzny — historical 1911 performance",
+        "src": "audio/tobs-c15-130665.mp3"
+      },
+      {
+        "title": "Polonez Kosciuszkowski — historical 1915 performance",
+        "src": "audio/tobs-c15-15249.mp3"
+      },
+      {
+        "title": "Idzie Stary Bes Wies — 1911-07-18 · archive stream",
+        "src": "https://data.labs.loc.gov/jukebox/audio/jukebox-130636_1.mp3"
+      },
+      {
+        "title": "Nasz Chlopicki — 1915-10-21 · archive stream",
+        "src": "https://data.labs.loc.gov/jukebox/audio/jukebox-15273_1.mp3"
+      }
+    ],
+    "Austria": [
+      {
+        "title": "Brüderlein fein — Frida Bennèche — original historical recording",
+        "src": "audio/tobs-international-batch3-19147.mp3"
+      },
+      {
+        "title": "Chorus of priests : Grand Isis! — historical 1913 performance",
+        "src": "audio/tobs-c15-133032.mp3"
+      }
+    ],
+    "Sweden": [
+      {
+        "title": "Drick ur ditt glas — original 1906 recording",
+        "src": "audio/tobs-minors-batch4-123353.mp3"
+      },
+      {
+        "title": "Hell dig, du höga Nord! — original 1916 recording",
+        "src": "audio/tobs-minors-batch4-16725.mp3"
+      },
+      {
+        "title": "Aktenskapsfragan — historical 1916 performance",
+        "src": "audio/tobs-c15-17981.mp3"
+      },
+      {
+        "title": "Kung Carl XII — historical 1916 performance",
+        "src": "audio/tobs-c15-16730.mp3"
+      },
+      {
+        "title": "Lifdrabanten och kung Erik — historical 1916 performance",
+        "src": "audio/tobs-c15-17593.mp3"
+      },
+      {
+        "title": "Till Osterland vill jag fara — 1916-05-25 · archive stream",
+        "src": "https://data.labs.loc.gov/jukebox/audio/jukebox-16737_1.mp3"
+      },
+      {
+        "title": "Alvegrens vals — Swedish traditional music · original 1940 field recording",
+        "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Alvegrens%20vals%20-%20SMV%20-%20SVA%20BB%205310%2005.wav"
+      },
+      {
+        "title": "Baxningsvisa — Swedish traditional music · original 1940 field recording",
+        "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Baxningsvisa%20-%20SMV%20-%20SVA%20BB%205308%2058.wav"
+      },
+      {
+        "title": "Brudmarsch D-dur — Swedish traditional music · original 1940 field recording",
+        "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Brudmarsch%20D-dur%20-%20SMV%20-%20SVA%20BB%205310%2001.wav"
+      },
+      {
+        "title": "Brudmarsch G-dur — Swedish traditional music · original 1940 field recording",
+        "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Brudmarsch%20G-dur%20-%20SMV%20-%20SVA%20BB%205310%2007.wav"
+      },
+      {
+        "title": "Orrepolska — Swedish traditional music · original 1940 field recording",
+        "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Orrepolska%20-%20SMV%20-%20SVA%20BB%205310%2006.wav"
+      },
+      {
+        "title": "Romins polska — Swedish traditional music · original 1940 field recording",
+        "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Romins%20polska%20-%20SMV%20-%20SVA%20BB%205310%2004.wav"
+      },
+      {
+        "title": "Skålstycke G-dur — Swedish traditional music · original 1940 field recording",
+        "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Sk%C3%A5lstycke%20G-dur%20-%20SMV%20-%20SVA%20BB%205310%2002.wav"
+      },
+      {
+        "title": "Staikstrik — Swedish traditional music · original 1940 field recording",
+        "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Staikstrik%20-%20SMV%20-%20SVA%20BB%205310%2003.wav"
+      },
+      {
+        "title": "Gånglåt fr Frösön — original 1943 Swedish field recording",
+        "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/G%C3%A5ngl%C3%A5t%20fr%20Fr%C3%B6s%C3%B6n%20-%20SMV%20-%20SVA%20BB%205311%2020.wav"
+      },
+      {
+        "title": "Jämtländsk polska — original 1943 Swedish field recording",
+        "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/J%C3%A4mtl%C3%A4ndsk%20polska%20-%20SMV%20-%20SVA%20BB%205311%2015.wav"
+      },
+      {
+        "title": "Polska — original 1943 Swedish field recording",
+        "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Polska%20-%20SMV%20-%20SVA%20BB%205311%2028.wav"
+      },
+      {
+        "title": "Polska e fadern — original 1943 Swedish field recording",
+        "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Polska%20e%20fadern%20-%20SMV%20-%20SVA%20BB%205311%2031.wav"
+      },
+      {
+        "title": "Polska e Lapp-Nils — original 1943 Swedish field recording",
+        "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Polska%20e%20Lapp-Nils%20-%20SMV%20-%20SVA%20BB%205311%2017.wav"
+      },
+      {
+        "title": "Polska e morfar, Innersta friden — original 1943 Swedish field recording",
+        "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Polska%20e%20morfar%2C%20Innersta%20friden%20-%20SMV%20-%20SVA%20BB%205311%2027.wav"
+      },
+      {
+        "title": "Polska efter Elias Hedberg — original 1943 Swedish field recording",
+        "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Polska%20efter%20Elias%20Hedberg%20-%20SMV%20-%20SVA%20BB%205311%2014.wav"
+      },
+      {
+        "title": "Polska till dottern — original 1943 Swedish field recording",
+        "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Polska%20till%20dottern%20-%20SMV%20-%20SVA%20BB%205311%2021.wav"
+      },
+      {
+        "title": "Vals (tills m brodern) — original 1943 Swedish field recording",
+        "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Vals%20(tills%20m%20brodern)%20-%20SMV%20-%20SVA%20BB%205311%2030.wav"
+      },
+      {
+        "title": "Vals — original 1943 Swedish field recording",
+        "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Vals%20-%20SMV%20-%20SVA%20BB%205311%2029.wav"
+      },
+      {
+        "title": "Back-Olles brudlåt, Harbo — original 1942 recording · Swedish folk archive",
+        "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Back-Olles%20brudl%C3%A5t%2C%20Harbo%20-%20SMV%20-%20SVA%20BB%205312%2005.wav"
+      },
+      {
+        "title": "Eklundapolska nr 1 — original 1942 recording · Swedish folk archive",
+        "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Eklundapolska%20nr%201%20-%20SMV%20-%20SVA%20BB%205312%2002.wav"
+      },
+      {
+        "title": "Lilla Österman, Hjälsta — original 1942 recording · Swedish folk archive",
+        "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Lilla%20%C3%96sterman%2C%20Hj%C3%A4lsta%20-%20SMV%20-%20SVA%20BB%205312%2008.wav"
+      },
+      {
+        "title": "Långbacka Jans polska — original 1942 recording · Swedish folk archive",
+        "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/L%C3%A5ngbacka%20Jans%20polska%20-%20SMV%20-%20SVA%20BB%205312%2001.wav"
+      },
+      {
+        "title": "Mungamarschen — original 1942 recording · Swedish folk archive",
+        "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Mungamarschen%20-%20SMV%20-%20SVA%20BB%205312%2007.wav"
+      },
+      {
+        "title": "Polska efter August Frank, Hjälsta — original 1942 recording · Swedish folk archive",
+        "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Polska%20efter%20August%20Frank%2C%20Hj%C3%A4lsta%20-%20SMV%20-%20SVA%20BB%205312%2009.wav"
+      },
+      {
+        "title": "Polska från Fjärdhundra — original 1942 recording · Swedish folk archive",
+        "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Polska%20fr%C3%A5n%20Fj%C3%A4rdhundra%20-%20SMV%20-%20SVA%20BB%205312%2006.wav"
+      },
+      {
+        "title": "Sko-Ella och näcken — original 1942 recording · Swedish folk archive",
+        "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Sko-Ella%20och%20n%C3%A4cken%20-%20SMV%20-%20SVA%20BB%205312%2004.wav"
+      },
+      {
+        "title": "Spel-Jerkers vals — original 1942 recording · Swedish folk archive",
+        "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Spel-Jerkers%20vals%20-%20SMV%20-%20SVA%20BB%205312%2003.wav"
+      },
+      {
+        "title": "En Lars å en Mas — original 1945 recording · Swedish folk archive",
+        "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/En%20Lars%20%C3%A5%20en%20Mas%20-%20SMV%20-%20SVA%20BB%205311%2035.wav"
+      },
+      {
+        "title": "Ett förnöjeligt sinn det är rikedomen min — original 1945 recording · Swedish folk archive",
+        "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Ett%20f%C3%B6rn%C3%B6jeligt%20sinn%20det%20%C3%A4r%20rikedomen%20min%20-%20SMV%20-%20SVA%20BB%205311%2037.wav"
+      },
+      {
+        "title": "Jag är böjd att älska båda slag — original 1945 recording · Swedish folk archive",
+        "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Jag%20%C3%A4r%20b%C3%B6jd%20att%20%C3%A4lska%20b%C3%A5da%20slag%20-%20SMV%20-%20SVA%20BB%205311%2036.wav"
+      },
+      {
+        "title": "Armbågsleken från Evertsberg — original 1941 Swedish field recording",
+        "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Armb%C3%A5gsleken%20fr%C3%A5n%20Evertsberg%20-%20SMV%20-%20SVA%20BB%205309%2023.wav"
+      },
+      {
+        "title": "Brudmarsch e Anders Söderlund — original 1941 Swedish field recording",
+        "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Brudmarsch%20e%20Anders%20S%C3%B6derlund%20-%20SMV%20-%20SVA%20BB%205309%2022.wav"
+      },
+      {
+        "title": "Du gamla du fria — original 1941 Swedish field recording",
+        "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Du%20gamla%20du%20fria%20-%20SMV%20-%20SVA%20BB%205309%2034.wav"
+      },
+      {
+        "title": "En känd visa — original 1941 Swedish field recording",
+        "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/En%20k%C3%A4nd%20visa%20-%20SMV%20-%20SVA%20BB%205309%2028.wav"
+      },
+      {
+        "title": "En visa till — original 1941 Swedish field recording",
+        "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/En%20visa%20till%20-%20SMV%20-%20SVA%20BB%205309%2029.wav"
+      },
+      {
+        "title": "Gånglåt — original 1941 Swedish field recording",
+        "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/G%C3%A5ngl%C3%A5t%20-%20SMV%20-%20SVA%20BB%205309%2024.wav"
+      },
+      {
+        "title": "Polska (Mjölnarpolska) — original 1941 Swedish field recording",
+        "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Polska%20(Mj%C3%B6lnarpolska)%20-%20SMV%20-%20SVA%20BB%205309%2026.wav"
+      },
+      {
+        "title": "Polska, Je skull fäll ut å fria — original 1941 Swedish field recording",
+        "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Polska%2C%20Je%20skull%20f%C3%A4ll%20ut%20%C3%A5%20fria%20-%20SMV%20-%20SVA%20BB%205309%2031.wav"
+      },
+      {
+        "title": "Polska, Kom fattigdom — original 1941 Swedish field recording",
+        "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Polska%2C%20Kom%20fattigdom%20-%20SMV%20-%20SVA%20BB%205309%2032.wav"
+      },
+      {
+        "title": "I dag som i går — 16-second Swedish folk vocal fragment; Levi Johansson; recorded 3 November 1945 · CC0 archive",
+        "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/I%20dag%20som%20i%20g%C3%A5r%20-%20SMV%20-%20SVA%20BB%205311%2032.wav"
+      },
+      {
+        "title": "Statt upp du källarepiga — 26-second Swedish folk vocal fragment; Levi Johansson; recorded 3 November 1945 · CC0 archive",
+        "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Statt%20upp%20du%20k%C3%A4llarepiga%20-%20SMV%20-%20SVA%20BB%205311%2033.wav"
+      },
+      {
+        "title": "Sätt dig på stolen du vallerman — 43-second Swedish folk vocal fragment; Levi Johansson; recorded 3 November 1945 · CC0 archive",
+        "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/S%C3%A4tt%20dig%20p%C3%A5%20stolen%20du%20vallerman%20-%20SMV%20-%20SVA%20BB%205311%2034.wav"
+      }
+    ],
+    "Norway": [
+      {
+        "title": "Hun er sød, hun er blid — original 1913 recording",
+        "src": "audio/tobs-minors-batch4-133882.mp3"
+      },
+      {
+        "title": "Sæterjentens søndag — original 1913 recording",
+        "src": "audio/tobs-minors-batch4-133885.mp3"
+      },
+      {
+        "title": "Det Norske flag — historical 1906 performance",
+        "src": "audio/tobs-c15-123367.mp3"
+      },
+      {
+        "title": "Eg veit ei liti gjenta — historical 1913 performance",
+        "src": "audio/tobs-c15-133883.mp3"
+      },
+      {
+        "title": "Kom med visor — historical 1914 performance",
+        "src": "audio/tobs-c15-135074.mp3"
+      }
+    ],
+    "Finland": [
+      {
+        "title": "Taivas on sininen ja valkoinen — original 1916 recording",
+        "src": "audio/tobs-minors-batch4-18368.mp3"
+      },
+      {
+        "title": "Ei taivahan alla — original 1916 recording",
+        "src": "audio/tobs-minors-batch4-18369.mp3"
+      },
+      {
+        "title": "Maamme — U.S. Navy Band · modern performance of 1848 anthem",
+        "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/United%20States%20Navy%20Band%20-%20Maamme.ogg"
+      }
+    ],
+    "Denmark": [
+      {
+        "title": "Fritz og Lise — original 1906 recording",
+        "src": "audio/tobs-minors-batch4-124182.mp3"
+      },
+      {
+        "title": "Legende — historical 1906 performance",
+        "src": "audio/tobs-c15-124178.mp3"
+      },
+      {
+        "title": "Gobble duet — historical 1906 performance",
+        "src": "audio/tobs-c15-124176.mp3"
+      }
+    ],
+    "Mexico": [
+      {
+        "title": "Adela — original 1914 recording",
+        "src": "audio/tobs-minors-batch4-258926.mp3"
+      },
+      {
+        "title": "Alejandra — original historical recording",
+        "src": "audio/tobs-c11-12663.mp3"
+      },
+      {
+        "title": "Over the Waves (Sobre las olas) — original 1915 recording",
+        "src": "audio/tobs-c12-13857.mp3"
+      },
+      {
+        "title": "Chaqueteros — original 1914 recording",
+        "src": "audio/tobs-c13-11850.mp3"
+      },
+      {
+        "title": "La Golondrina — original 1906 recording",
+        "src": "audio/tobs-c13-249295.mp3"
+      }
+    ],
+    "Argentina": [
+      {
+        "title": "Mi ricurita — tango — original historical recording",
+        "src": "audio/tobs-c11-15618.mp3"
+      },
+      {
+        "title": "El amanecer — original 1915 recording",
+        "src": "audio/tobs-c12-189361.mp3"
+      },
+      {
+        "title": "El Choclo — Tango — original 1916 recording",
+        "src": "audio/tobs-c13-17295.mp3"
+      },
+      {
+        "title": "Himno Nacional Argentino — U.S. Navy Band · modern full instrumental",
+        "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Himno%20Nacional%20Argentino%20instrumental.ogg"
+      },
+      {
+        "title": "Don Juan — Vicente Greco y Orquesta Típica Criolla · 1910",
+        "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Vicente%20Greco%26OrqT%C3%ADpica-Don%20Juan%20(1910).ogg"
+      },
+      {
+        "title": "Los Mamertos — Ángel Villoldo · 1910",
+        "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Villoldo-Los%20Mamertos%20(1910).ogg"
+      },
+      {
+        "title": "La gaucha Manuela — Juan Maglio quartet · 1912",
+        "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/JuanMaglio%20Pacho-LaGauchaManuela-(1912).ogg"
+      }
+    ],
+    "Brazil": [
+      {
+        "title": "A madrugada exul — original historical recording",
+        "src": "audio/tobs-c11-126387.mp3"
+      },
+      {
+        "title": "Intrigas no Boteco do Padilha — Luís Americano · original 1940 recording",
+        "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Intrigas%20no%20Boteco%20do%20Padilha%20-%20Luis%20Americano%201940.ogg"
+      },
+      {
+        "title": "Amapá — Dante Santoro · original 1941 recording",
+        "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Amap%C3%A1%20-%20Dante%20Santoro%20-%201941-%20Juca%20Storoni.ogg"
+      },
+      {
+        "title": "Hino Nacional Brasileiro Durante Segunda Guerra Mundial na Itália (1944) — original 1944 recording · Brazilian wartime anthem in Italy",
+        "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Hino%20Nacional%20Brasileiro%20Durante%20Segunda%20Guerra%20Mundial%20na%20It%C3%A1lia%20(1944).ogg"
+      },
+      {
+        "title": "Corta jaca — Grupo Chiquinha Gonzaga · 1910–1912",
+        "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Corta%20jaca%201912.ogg"
+      }
+    ],
+    "Greece": [
+      {
+        "title": "Estudiantina waltz — original historical recording",
+        "src": "audio/tobs-c11-16628.mp3"
+      },
+      {
+        "title": "Spanish rhapsody — original historical recording",
+        "src": "audio/tobs-c11-16627.mp3"
+      }
+    ],
+    "Spain": [
+      {
+        "title": "La paloma — original 1903 recording",
+        "src": "audio/tobs-c12-117554.mp3"
+      },
+      {
+        "title": "Meus amores — original 1906 recording",
+        "src": "audio/tobs-c12-123293.mp3"
+      },
+      {
+        "title": "Marcha Real — historical 1915 Odeon recording",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Marcha_Real_%281915%29.ogg"
+      }
+    ],
+    "Canada": [
+      {
+        "title": "O Canada — Victor Military Band, original 1915 recording",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/7/71/O_Canada_instrumental_1916.ogg"
+      }
+    ],
+    "Australia": [
+      {
+        "title": "Advance Australia Fair — 1915 original recording (39 sec)",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Advance_Australia_Fair_%281915%29.ogg"
+      }
+    ],
+    "Netherlands": [
+      {
+        "title": "Het Wilhelmus — first historical recording, 1899",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/0/06/Het_Wilhelmus_%28first_recording_1899%29.ogg"
+      },
+      {
+        "title": "Wilhelmus — Henri Dons, circa 1920",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/1/13/Henri_Dons_-_Wilhelmus.ogg"
+      }
+    ],
+    "Estonia": [
+      {
+        "title": "Mu isamaa, mu õnn ja rõõm — 1914 instrumental (35 sec)",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/5/55/Estonian_National_Anthem_%28first_instrumental_recording%29.oga"
+      },
+      {
+        "title": "Mu isamaa, mu õnn ja rõõm — Otto Bachmann · 1908",
+        "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Mu%20isamaa%2C%20mu%20%C3%B5nn%20ja%20r%C3%B5%C3%B5m%20(first%20vocal%20recording).ogg"
+      },
+      {
+        "title": "Kuldrannake — 1908 · historical archive recording",
+        "src": "audio/tobs-archive-7e77c90d0e45.mp3"
+      }
+    ],
+    "Belgium": [
+      {
+        "title": "La Brabançonne — U.S. Navy Band (modern circa 2003 performance)",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/e/e8/La_Braban%C3%A7onne.oga"
+      }
+    ],
+    "Hungary": [
+      {
+        "title": "A ven czigany — original 1916 recording",
+        "src": "audio/tobs-c16-17138.mp3"
+      },
+      {
+        "title": "Azert csillag, hogy ragyogjon — original 1911 recording",
+        "src": "audio/tobs-c16-131087.mp3"
+      },
+      {
+        "title": "Hungarian czardas — original 1916 recording",
+        "src": "audio/tobs-c16-16366.mp3"
+      },
+      {
+        "title": "Hungarian Rhapsody No. 2 — Part 1 · Arthur Pryor's Band · 1908-09-15",
+        "src": "https://data.labs.loc.gov/jukebox/audio/jukebox-126679_1.mp3"
+      },
+      {
+        "title": "Hungarian Rhapsody No. 2 — Part 2 · Arthur Pryor's Band · 1908-09-18",
+        "src": "https://data.labs.loc.gov/jukebox/audio/jukebox-126691_1.mp3"
+      },
+      {
+        "title": "Hungarian dance no. 5 — 1916-02-04 · archive stream",
+        "src": "https://data.labs.loc.gov/jukebox/audio/jukebox-187866_1.mp3"
+      }
+    ],
+    "Czechoslovakia": [
+      {
+        "title": "Vaska a Marenky — original 1912 recording",
+        "src": "audio/tobs-c16-131426.mp3"
+      },
+      {
+        "title": "Kytice Smes Narodnick, pisni Doa Pijaci — original 1911 recording",
+        "src": "audio/tobs-c16-187333.mp3"
+      },
+      {
+        "title": "Listecku dubovy — original 1911 recording",
+        "src": "audio/tobs-c16-130593.mp3"
+      },
+      {
+        "title": "Rekruti — original 1907 recording · external archive stream",
+        "src": "https://data.labs.loc.gov/jukebox/audio/jukebox-125361_1.mp3"
+      },
+      {
+        "title": "Ne ty to nepovis — 1912-01-24 · archive stream",
+        "src": "https://data.labs.loc.gov/jukebox/audio/jukebox-131436_1.mp3"
+      },
+      {
+        "title": "Vesely Mlandenci — 1907-08-01 · archive stream",
+        "src": "https://data.labs.loc.gov/jukebox/audio/jukebox-125363_1.mp3"
+      }
+    ],
+    "Bulgaria": [
+      {
+        "title": "Bulgarian dance — original 1915 recording",
+        "src": "audio/tobs-c16-13218.mp3"
+      },
+      {
+        "title": "Shumi Maritsa — Marko Nešić · 1910s recording",
+        "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Marko%20Ne%C5%A1i%C4%87%20Shumi%20Maritsa.ogg"
+      }
+    ],
+    "Romania": [
+      {
+        "title": "Na falach Dunaju (Waves of the Danube) — original 1918 recording · external archive stream",
+        "src": "https://data.labs.loc.gov/jukebox/audio/jukebox-29502_1.mp3"
+      },
+      {
+        "title": "Deșteaptă-te, române! — Victor Military Band · 1918-02-26",
+        "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/De%C8%99teapt%C4%83-te%2C%20rom%C3%A2ne!%20(Victor%20Military%20Band).ogg"
+      }
+    ],
+    "Portugal": [
+      {
+        "title": "Lu Lu Fado — Le vrai fado portugais — original 1914 recording · external archive stream",
+        "src": "https://data.labs.loc.gov/jukebox/audio/jukebox-10884_1.mp3"
+      },
+      {
+        "title": "A Portuguesa — U.S. Navy Band · modern instrumental (1890 composition)",
+        "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/A%20Portuguesa.ogg"
+      }
+    ],
+    "Yugoslavia": [
+      {
+        "title": "National Anthem of the Kingdom of Yugoslavia — historical recording attributed to 1918",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Himna_Kraljevine_Jugoslavije.ogg"
+      },
+      {
+        "title": "Hey, Slavs — U.S. Navy Band · modern instrumental (1834 composition; later Yugoslav anthem)",
+        "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/United%20States%20Navy%20Band%20-%20Hey%2C%20Slavs.ogg"
+      }
+    ],
+    "New Zealand": [
+      {
+        "title": "God Defend New Zealand — U.S. Navy Band instrumental (modern circa 2003)",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/d/d6/God_Defend_New_Zealand_instrumental.ogg"
+      }
+    ],
+    "Turkey": [
+      {
+        "title": "İstiklâl Marşı — U.S. Navy Band (modern instrumental) — c. 2000 · archive stream",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/9/99/Istikl%C3%A2l_Marsi_instrumetal.ogg"
+      },
+      {
+        "title": "Sivastopol Marşı — Hafiz Yashar Bey · 1910",
+        "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Sivastopol%20%C3%96n%C3%BCnde%20Yatar%20Gemiler.ogg"
+      },
+      {
+        "title": "Hamidiye March — Odeon Saz Group · 1908–1912",
+        "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Hamidiye%20March%20by%20Nedjib%20Pasha.ogg"
+      },
+      {
+        "title": "Vatan March — Mizikay-i Hümayun Orkestras · attributed to 1919",
+        "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Vatan%20March.ogg"
+      }
+    ],
+    "Iceland": [
+      {
+        "title": "Lofsöngur — U.S. Navy Band (modern instrumental) — c. 2003 · archive stream",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Lofs%C3%B6ngur.ogg"
+      }
+    ],
+    "Latvia": [
+      {
+        "title": "Dievs, svētī Latviju! — U.S. Navy Band — 1995 · archive stream",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/5/55/Latvian_National_Anthem.ogg"
+      }
+    ],
+    "Lithuania": [
+      {
+        "title": "Tautiška giesmė — U.S. Navy Band instrumental — c. 2003 · archive stream",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Tauti%C5%A1ka_giesme_instrumental.oga"
+      },
+      {
+        "title": "Lietuva, Tėvyne mūsų — Mikas Petrauskas · 2 April 1915",
+        "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Lietuva%2C%20T%C4%97vyne%20m%C5%ABs%C5%B3%20(1915)%20%E2%80%94%20Columbia%20E2356.ogg"
+      }
+    ],
+    "Chile": [
+      {
+        "title": "Himno Nacional de Chile — U.S. Navy Band — modern; exact recording year unspecified · archive stream",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/6/6e/United_States_Navy_Band_-_National_Anthem_of_Chile.ogg"
+      }
+    ],
+    "Uruguay": [
+      {
+        "title": "Himno Nacional de Uruguay — complete U.S. Navy Band performance — c. 2003 · archive stream",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/2/2b/United_States_Navy_Band_-_National_Anthem_of_Uruguay_%28complete%29.ogg"
+      },
+      {
+        "title": "El Cimarrón — Part I — Arturo de Nava · historical recording",
+        "src": "audio/tobs-uruguay-cimarron-1.mp3"
+      },
+      {
+        "title": "El Cimarrón — Part II — Arturo de Nava · historical recording",
+        "src": "audio/tobs-uruguay-cimarron-2.mp3"
+      },
+      {
+        "title": "Pericón nacional — Arturo de Nava · historical recording",
+        "src": "audio/tobs-uruguay-pericon.mp3"
+      },
+      {
+        "title": "Tango de los negros — Arturo de Nava · historical recording",
+        "src": "audio/tobs-uruguay-tango.mp3"
+      }
+    ],
+    "South Africa": [
+      {
+        "title": "South African National Anthem — U.S. Navy Band (modern version) — c. 1996 · archive stream",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/1/1d/South_African_national_anthem.oga"
+      },
+      {
+        "title": "Sarie Marais — Chris A. Blignaut & The Melodians · c. 1931 recording",
+        "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Sarie%20Marais.ogg"
+      }
+    ],
+    "Philippines": [
+      {
+        "title": "Lupang Hinirang — U.S. Navy Band (c. 1994 modern instrumental)",
+        "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Lupang_Hinirang_instrumental.ogg"
+      },
+      {
+        "title": "Ang Maya — Maria Evangelista Carpena · 1908",
+        "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/1908%20Recording%20of%20Ang%20Maya%20by%20Maria%20Evangelista%20Carpena.ogg"
+      },
+      {
+        "title": "La Sampaguita — Philippine Constabulary Band · 1910",
+        "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/La%20Sampaguita%20Philippine%20Constabulary%20Band.ogg"
+      }
+    ],
+    "Siam / Thailand": [
+      {
+        "title": "Phleng Chat Thai — U.S. Navy Band (2004 modern instrumental)",
+        "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Thai_National_Anthem_-_US_Navy_Band.ogg"
+      },
+      {
+        "title": "Sansoen Phra Barami — U.S. Navy Band (modern royal anthem)",
+        "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Thai_Royal_Anthem_-_US_Navy_Band.ogg"
+      },
+      {
+        "title": "Scene from the Rama Legend — traditional Siamese musical drama · original 1931 recording",
+        "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Scene%20from%20the%20Rama%20legend%20(1931).ogg"
+      },
+      {
+        "title": "Kham Hom (Sweet Words) — Siamese theater group · original 1900 recording",
+        "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Kham%20Hom%20-%20Sweet%20Words.ogg"
+      },
+      {
+        "title": "Phleng Chat Siam — naval ensemble, Chan Khamvilai lyrics · 1934 recording",
+        "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Phleng%20Chat%20Siam%20(Chan%20Khamvilai%20lyrics).ogg"
+      }
+    ],
+    "Iran": [
+      {
+        "title": "Sorude Melli — Imperial Iranian anthem (1933) · modern U.S. Navy Band performance",
+        "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Former%20imperial%20Iranian%20national%20anthem%2C%20performed%20by%20the%20United%20States%20Navy%20Band.oga"
+      },
+      {
+        "title": "Popular Song — traditional Persian music · original 1931 recording",
+        "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Popular%20song%20(1931).ogg"
+      }
+    ],
+    "Iraq": [
+      {
+        "title": "As-Salam al-Malaki — 1924–1958 royal anthem · later performance, CC BY 3.0",
+        "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Former%20Iraqi%20national%20anthem%2C%201924-1958.oga"
+      },
+      {
+        "title": "Rah Wilfy — Badria Anwar · traditional Iraqi song · c. 1928",
+        "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Rah%20Wilfy%20(c.1928).ogg"
+      }
+    ],
+    "Ethiopia": [
+      {
+        "title": "Ityopp'ya Hoy dess yibelish — 1930 imperial anthem · 1954 performance",
+        "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Ityopp'ya%20Hoy%20dess%20yibelish.ogg"
+      }
+    ],
+    "Afghanistan": [
+      {
+        "title": "Baz karé man va mashough beh peygham oftad — Mizar Nazar Khan · original c. 1928",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/1/13/Baz_kar%C3%A9_man_va_mashough_beh_peygham_oftad_.ogg"
+      }
+    ],
+    "Switzerland": [
+      {
+        "title": "Schweizerpsalm — Swiss Army Central Band · original 1938 instrumental recording",
+        "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Schweizerpsalm%20%281938%20instrumental%29.ogg"
+      }
+    ],
+    "Dutch East Indies / Indonesia": [
+      {
+        "title": "Indonesia Raya — 1928 independence song · U.S. Navy Band instrumental (c. 1953)",
+        "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Indonesia_Raya_instrumental.ogg"
+      },
+      {
+        "title": "Gamelan Anklung Berong Pengetjet — Bali · original 1931 recording",
+        "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Gamelan%20Anklung%20Berong%20Pengetjet%20(1931).ogg"
+      },
+      {
+        "title": "Gamelan Djoged Tjedjing-Kereman — Bali · original 1931 recording",
+        "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Gamelan%20Djoged%20Tjedjing-Kereman%20(1931).oga"
+      },
+      {
+        "title": "Gamelan Gong Lagu Kebiar — Bali · original 1931 recording",
+        "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Gamelan%20Gong%20Lagu%20Kebiar%20(1931).ogg"
+      },
+      {
+        "title": "Gamelan Pelog Kinanti Madumurti — Java · original 1931 recording",
+        "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Gamelan%20Pelog%20Kinanti%20madumurti%20(1931).ogg"
+      },
+      {
+        "title": "Gamelan Slendro Sekar Gadung — Java · original 1931 recording",
+        "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Gamelan%20Slendro%20Sekar%20gadung%20(1931).oga"
+      }
+    ],
+    "China (Nationalist)": [
+      {
+        "title": "March of the Volunteers — 1935 anti-Japanese resistance song · U.S. Navy Band performance (2003)",
+        "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/March%20of%20the%20Volunteers%20instrumental.ogg"
+      },
+      {
+        "title": "Pu Tian Yue — Victor Military Band · original 1914 recording",
+        "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Pu%20Tian%20Yue.ogg"
+      },
+      {
+        "title": "Yu Wang Tan Ming — Jianhong He · original circa 1920 recording",
+        "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Yu%20Wang%20Tan%20Ming%20(c.%201920).ogg"
+      },
+      {
+        "title": "Hsi-pi Tso fang Tsao — Chinese dramatic music · 1931 recording",
+        "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Hsi-pi%20Tso%20fang%20Tsao%20(1931).ogg"
+      },
+      {
+        "title": "Kun-ch'ü P'i-p'a-chi — Chinese traditional opera · 1931 recording",
+        "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Kun-ch'%C3%BC%20P'i-p'a-chi%20(1931).ogg"
+      },
+      {
+        "title": "Pang-tse Nan-tien-men — Chinese dramatic music · 1931 recording",
+        "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Pang-tse%20Nan-tien-men%20(1931).oga"
+      },
+      {
+        "title": "San Min Chu I — historical Republic of China anthem recording (1930s)",
+        "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Anthem%20of%20Republic%20of%20China%201930s.oga"
+      }
+    ],
+    "Paraguay": [
+      {
+        "title": "Himno Nacional Paraguayo — 1933 arrangement · U.S. Navy Band (circa 2000)",
+        "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Paraguayan%20National%20Anthem.oga"
+      }
+    ],
+    "Manchukuo": [
+      {
+        "title": "Manchukuo national anthem — Japan Victrola Chorus (1935 historical recording)",
+        "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Manchukuo%20National%20Anthem%201933-1942%20Chinese%20Korean.ogg"
+      },
+      {
+        "title": "Manchukuo national anthem — Chinese-language version · 1942 recording",
+        "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Manchukuo%20National%20Anthem%201942%20(zh).opus"
+      },
+      {
+        "title": "Manchukuo national anthem — 1942 recording",
+        "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Manchukuo%20National%20Anthem%201942.ogg"
+      }
+    ],
+    "British Raj / India": [
+      {
+        "title": "Raga Bhairavi — Meerut art song · original 1931 recording",
+        "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Art%20song%20from%20Meerut%20Raga%20Bhairavi%20(1931).ogg"
+      },
+      {
+        "title": "Raga Bilaval — Jammu art song · original 1931 recording",
+        "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Art-song%20from%20Jummoo%20Raga%20Bilaval%20(1931).ogg"
+      },
+      {
+        "title": "Thumri — Gauhar Jaan · original 1905 recording",
+        "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Thumari%20By%20Gauhar%20Jaan%20Recorded%20in%201905.ogg"
+      },
+      {
+        "title": "Aan Baan Jiya Me Laage — Gauhar Jaan · original 1904 recording",
+        "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Aan%20Baan%20Jiya%20Mein%20Lago.ogg"
+      }
+    ],
+    "Yunnan": [
+      {
+        "title": "Pu Tian Yue — Victor Military Band · original 1914 recording · shared Chinese archival programming (not region-specific)",
+        "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Pu%20Tian%20Yue.ogg"
+      },
+      {
+        "title": "Hsi-pi Tso fang Tsao — Chinese dramatic music · 1931 recording · shared Chinese archival programming (not region-specific)",
+        "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Hsi-pi%20Tso%20fang%20Tsao%20(1931).ogg"
+      }
+    ],
+    "Sichuan Clique": [
+      {
+        "title": "Yu Wang Tan Ming — Jianhong He · original circa 1920 recording · shared Chinese archival programming (not region-specific)",
+        "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Yu%20Wang%20Tan%20Ming%20(c.%201920).ogg"
+      },
+      {
+        "title": "Kun-ch'ü P'i-p'a-chi — Chinese traditional opera · 1931 recording · shared Chinese archival programming (not region-specific)",
+        "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Kun-ch'%C3%BC%20P'i-p'a-chi%20(1931).ogg"
+      }
+    ],
+    "Northeastern Army": [
+      {
+        "title": "Hsi-pi Tso fang Tsao — Chinese dramatic music · 1931 recording · shared Chinese archival programming (not region-specific)",
+        "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Hsi-pi%20Tso%20fang%20Tsao%20(1931).ogg"
+      },
+      {
+        "title": "Pang-tse Nan-tien-men — Chinese dramatic music · 1931 recording · shared Chinese archival programming (not region-specific)",
+        "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Pang-tse%20Nan-tien-men%20(1931).oga"
+      }
+    ],
+    "Shanxi": [
+      {
+        "title": "Kun-ch'ü P'i-p'a-chi — Chinese traditional opera · 1931 recording · shared Chinese archival programming (not region-specific)",
+        "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Kun-ch'%C3%BC%20P'i-p'a-chi%20(1931).ogg"
+      },
+      {
+        "title": "Pu Tian Yue — Victor Military Band · original 1914 recording · shared Chinese archival programming (not region-specific)",
+        "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Pu%20Tian%20Yue.ogg"
+      }
+    ],
+    "Sinkiang": [
+      {
+        "title": "Pang-tse Nan-tien-men — Chinese dramatic music · 1931 recording · shared Chinese archival programming (not region-specific)",
+        "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Pang-tse%20Nan-tien-men%20(1931).oga"
+      },
+      {
+        "title": "Yu Wang Tan Ming — Jianhong He · original circa 1920 recording · shared Chinese archival programming (not region-specific)",
+        "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Yu%20Wang%20Tan%20Ming%20(c.%201920).ogg"
+      }
+    ],
+    "Hebei-Chahar": [
+      {
+        "title": "Pu Tian Yue — Victor Military Band · original 1914 recording · shared Chinese archival programming (not region-specific)",
+        "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Pu%20Tian%20Yue.ogg"
+      },
+      {
+        "title": "Hsi-pi Tso fang Tsao — Chinese dramatic music · 1931 recording · shared Chinese archival programming (not region-specific)",
+        "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Hsi-pi%20Tso%20fang%20Tsao%20(1931).ogg"
+      }
+    ],
+    "Shandong Clique": [
+      {
+        "title": "Yu Wang Tan Ming — Jianhong He · original circa 1920 recording · shared Chinese archival programming (not region-specific)",
+        "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Yu%20Wang%20Tan%20Ming%20(c.%201920).ogg"
+      },
+      {
+        "title": "Kun-ch'ü P'i-p'a-chi — Chinese traditional opera · 1931 recording · shared Chinese archival programming (not region-specific)",
+        "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Kun-ch'%C3%BC%20P'i-p'a-chi%20(1931).ogg"
+      }
+    ],
+    "Khotan Ma": [
+      {
+        "title": "Pu Tian Yue — Victor Military Band · original 1914 recording · shared Chinese archival programming (not region-specific)",
+        "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Pu%20Tian%20Yue.ogg"
+      },
+      {
+        "title": "Hsi-pi Tso fang Tsao — Chinese dramatic music · 1931 recording · shared Chinese archival programming (not region-specific)",
+        "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Hsi-pi%20Tso%20fang%20Tsao%20(1931).ogg"
+      }
+    ],
+    "Qinghai Ma": [
+      {
+        "title": "Yu Wang Tan Ming — Jianhong He · original circa 1920 recording · shared Chinese archival programming (not region-specific)",
+        "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Yu%20Wang%20Tan%20Ming%20(c.%201920).ogg"
+      },
+      {
+        "title": "Kun-ch'ü P'i-p'a-chi — Chinese traditional opera · 1931 recording · shared Chinese archival programming (not region-specific)",
+        "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Kun-ch'%C3%BC%20P'i-p'a-chi%20(1931).ogg"
+      }
+    ],
+    "Gansu Ma": [
+      {
+        "title": "Hsi-pi Tso fang Tsao — Chinese dramatic music · 1931 recording · shared Chinese archival programming (not region-specific)",
+        "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Hsi-pi%20Tso%20fang%20Tsao%20(1931).ogg"
+      },
+      {
+        "title": "Pang-tse Nan-tien-men — Chinese dramatic music · 1931 recording · shared Chinese archival programming (not region-specific)",
+        "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Pang-tse%20Nan-tien-men%20(1931).oga"
+      }
+    ],
+    "Ningxia Ma": [
+      {
+        "title": "Kun-ch'ü P'i-p'a-chi — Chinese traditional opera · 1931 recording · shared Chinese archival programming (not region-specific)",
+        "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Kun-ch'%C3%BC%20P'i-p'a-chi%20(1931).ogg"
+      },
+      {
+        "title": "Pu Tian Yue — Victor Military Band · original 1914 recording · shared Chinese archival programming (not region-specific)",
+        "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Pu%20Tian%20Yue.ogg"
+      }
+    ],
+    "Communist China": [
+      {
+        "title": "Pang-tse Nan-tien-men — Chinese dramatic music · 1931 recording · shared Chinese archival programming (not region-specific)",
+        "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Pang-tse%20Nan-tien-men%20(1931).oga"
+      },
+      {
+        "title": "Yu Wang Tan Ming — Jianhong He · original circa 1920 recording · shared Chinese archival programming (not region-specific)",
+        "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Yu%20Wang%20Tan%20Ming%20(c.%201920).ogg"
+      }
+    ],
+    "Guangxi Clique": [
+      {
+        "title": "Pu Tian Yue — Victor Military Band · original 1914 recording · shared Chinese archival programming (not region-specific)",
+        "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Pu%20Tian%20Yue.ogg"
+      },
+      {
+        "title": "Hsi-pi Tso fang Tsao — Chinese dramatic music · 1931 recording · shared Chinese archival programming (not region-specific)",
+        "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Hsi-pi%20Tso%20fang%20Tsao%20(1931).ogg"
+      }
+    ],
+    "Guangdong Clique": [
+      {
+        "title": "Yu Wang Tan Ming — Jianhong He · original circa 1920 recording · shared Chinese archival programming (not region-specific)",
+        "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Yu%20Wang%20Tan%20Ming%20(c.%201920).ogg"
+      },
+      {
+        "title": "Kun-ch'ü P'i-p'a-chi — Chinese traditional opera · 1931 recording · shared Chinese archival programming (not region-specific)",
+        "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Kun-ch'%C3%BC%20P'i-p'a-chi%20(1931).ogg"
+      }
+    ],
+    "Aussa": [
+      {
+        "title": "Ityopp'ya Hoy dess yibelish — 1930 Ethiopian imperial anthem · 1954 performance · shared Ethiopian programming (not Afar-specific)",
+        "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Ityopp'ya%20Hoy%20dess%20yibelish.ogg"
+      }
+    ],
+    "Congo": [
+      {
+        "title": "Lem'Boumga A — traditional Congolese music · original 1931 colonial exposition recording",
+        "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Lem'Boumga%20A.ogg"
+      },
+      {
+        "title": "Lem'Boumga B — traditional Congolese music · original 1931 colonial exposition recording",
+        "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Lem'Boumga%20B.ogg"
+      }
+    ]
+  }
+}

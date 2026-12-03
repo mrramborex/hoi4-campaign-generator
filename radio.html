@@ -1,0 +1,451 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#1c221c"><title>TOBS · Trans-Oceanic Broadcasting System</title>
+<style>
+:root{font-family:Georgia,'Times New Roman',serif;color:#e7ddc7;background:#161d19}*{box-sizing:border-box}body{margin:0;min-height:100vh;padding:35px 18px;background:radial-gradient(ellipse at 50% 20%,#354236 0%,#1b241e 48%,#111812 100%);display:flex;align-items:center;justify-content:center}
+button,select,input{font:inherit}button{cursor:pointer}button:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid #f9d28d;outline-offset:3px}.page{width:min(100%,770px)}.heading{margin-bottom:25px}.eyebrow{font:700 11px/1.4 system-ui;letter-spacing:.22em;color:#d9bd87}.heading h1{font-size:clamp(25px,5vw,38px);margin:7px 0 8px;color:#f4e4c4}.heading p,.note{font:13px/1.6 system-ui;color:#bfc5b8;margin:0}
+.radio{border:5px solid #28160e;border-radius:35px 35px 26px 26px;padding:20px 22px 18px;position:relative;background:repeating-linear-gradient(7deg,transparent 0 4px,#ffffff08 5px 6px,transparent 7px 13px),linear-gradient(110deg,#4a2414 0%,#8a4d2b 14%,#a76538 33%,#713b23 57%,#9c5a32 83%,#452314 100%);box-shadow:inset 0 0 0 3px #bd8a51,inset 0 0 0 7px #442519,inset 0 10px 17px #ffffff17,0 23px 45px #000a}
+.top-trim{height:9px;border-radius:100%;margin:0 16px 15px;background:linear-gradient(#e5b87b,#73411f,#28180d);opacity:.8}.brand{text-align:center;margin:3px 0 15px}.brand strong{font:700 clamp(15px,3vw,22px)/1.2 Georgia;letter-spacing:.2em;color:#f1d9a6;text-shadow:1px 2px 2px #26140c}.brand small{display:block;margin-top:5px;font:700 10px system-ui;letter-spacing:.16em;color:#e8c899}
+.front{background:linear-gradient(135deg,#e2c99d,#b8a176 30%,#d6b989 65%,#9e8054);border:5px ridge #cba06a;border-radius:17px 17px 13px 13px;padding:15px;box-shadow:inset 0 0 0 2px #644122,0 6px 13px #1c0c0780}
+.upper{display:grid;grid-template-columns:1.2fr 1fr;gap:15px;align-items:stretch}.speaker{position:relative;min-height:220px;border:8px solid #754528;border-radius:90px 90px 20px 20px;background:repeating-linear-gradient(0deg,#7d6544 0 2px,#b69b6d 3px 6px,#9a8059 7px 9px);box-shadow:inset 0 0 0 3px #d0b17b,inset 0 0 18px #251c13}.speaker:after{content:"";position:absolute;inset:12px;border-radius:75px 75px 12px 12px;background:repeating-linear-gradient(90deg,transparent 0 13px,#5c422d91 14px 18px,transparent 19px 27px);opacity:.8}
+.dial-housing{border:5px solid #6c4328;border-radius:15px;background:linear-gradient(#3d3022,#201e17);padding:11px;box-shadow:inset 0 0 0 2px #b89256}.dial-title{font:700 10px system-ui;letter-spacing:.14em;color:#d4bb8d;text-align:center;margin-bottom:10px}.glass{min-height:148px;border-radius:45% 45% 12px 12px / 16% 16% 12px 12px;border:3px solid #a88b55;background:linear-gradient(120deg,#ffffff4a,transparent 20% 70%,#ffffff26),linear-gradient(#d8bd83,#e8d09a 55%,#a98750);padding:14px 10px 10px;box-shadow:inset 0 0 14px #3c2815,0 0 0 2px #201d15}.radio.on .glass{box-shadow:inset 0 0 14px #3c2815,0 0 24px #f2bd6680}.dial-frequencies{display:flex;justify-content:space-between;font:700 11px system-ui;color:#4d3625}.dial-track{position:relative;height:27px;margin:12px 3px;background:repeating-linear-gradient(90deg,#614b30 0 1px,transparent 1px 10%);border-top:1px solid #76593a;border-bottom:1px solid #76593a}.needle{position:absolute;top:-6px;bottom:-6px;left:var(--position,10%);width:3px;background:#aa2f20;box-shadow:0 0 3px #7d211b;transition:left .2s}.dial-foot{font:700 9px system-ui;letter-spacing:.08em;text-align:center;color:#503b28}.station-name{font-size:clamp(16px,2.5vw,22px);line-height:1.2;text-align:center;color:#f0d49c;margin:11px 0 4px;min-height:28px}.station-info{text-align:center;font:12px/1.4 system-ui;color:#d2bf99;min-height:35px}.indicator{font:700 10px system-ui;text-align:center;letter-spacing:.12em;color:#b5ad9a}.radio.on .indicator{color:#f0c579}
+.controls{display:grid;grid-template-columns:1fr 1fr 1fr;gap:13px;margin-top:15px}.panel{border:1px solid #725035;border-radius:9px;background:linear-gradient(#c9ad7b,#ae9061);padding:12px;color:#392b1e;min-width:0}.panel label,.panel .label{display:block;font:700 10px system-ui;letter-spacing:.11em;margin-bottom:8px}.panel select{width:100%;min-width:0;border:1px solid #7e5934;border-radius:5px;background:#f2e1b9;color:#38251b;padding:9px 5px;font:12px system-ui}.knob-row{display:flex;gap:8px;justify-content:center;align-items:center}.knob{border:4px solid #bc945c;width:57px;height:57px;border-radius:50%;color:#f4dcac;background:radial-gradient(circle at 35% 30%,#6a4e39,#221d18 67%);box-shadow:inset 0 0 0 2px #1a1614,0 3px 5px #0006;font:700 9px system-ui}.knob[aria-pressed=true]{border-color:#e0b56d}.knob.small{width:42px;height:42px;font-size:16px}.knob-row{flex-wrap:wrap}.controls{grid-template-columns:1.2fr 1.4fr 1fr}.volume{width:100%;accent-color:#6a3e24}.mode{padding:7px 11px;border-radius:5px;border:1px solid #6d492b;background:#433324;color:#f6e0b1;font:700 12px system-ui}.mode[aria-pressed=true]{background:#5e693d}.mode-note{font:10px/1.4 system-ui;color:#503923;margin-top:7px}.station-buttons{display:flex;gap:6px;margin-top:8px}.station-buttons button{flex:1;padding:7px 4px;border:1px solid #7a542e;border-radius:4px;background:#5c3a26;color:#f4deb8}.feet{display:flex;justify-content:space-between;padding:0 40px;position:relative;z-index:0;margin-top:-1px}.feet span{width:74px;height:18px;background:linear-gradient(#4a2919,#27150f 58%,#130b08);border:2px solid #28140b;border-top:0;border-radius:0 0 13px 13px;box-shadow:0 6px 7px #0006}.note{margin-top:19px}
+@media(max-width:650px){body{padding:16px 10px}.radio{padding:12px;border-radius:24px}.front{padding:9px}.upper{grid-template-columns:1fr}.speaker{min-height:120px;border-radius:70px 70px 12px 12px}.speaker:after{border-radius:60px 60px 8px 8px}.dial-housing{padding:8px}.glass{min-height:125px}.controls{grid-template-columns:1fr 1fr}.panel:first-child{grid-column:1/-1}.brand strong{letter-spacing:.1em}}
+@media(prefers-reduced-motion:reduce){.needle{transition:none}}
+body{padding:8px 10px;min-height:0;display:block;background:#1b241e}.page{width:min(100%,770px);margin:auto}.heading,.note{display:none}.radio{padding:12px 16px 10px;border-radius:27px}.top-trim{margin-bottom:8px;height:5px}.brand{margin:0 0 9px}.brand strong{font-size:18px}.brand small{font-size:9px}.front{padding:10px}.speaker{min-height:165px}.glass{min-height:112px}.station-name{margin:6px 0 2px;font-size:17px;min-height:22px}.station-info{min-height:20px}.dial-title{margin-bottom:5px}.dial-track{margin:8px 3px}.controls{margin-top:9px;gap:8px}.panel{padding:9px}.feet span{height:8px}@media(max-width:650px){.upper{grid-template-columns:1fr 1fr}.speaker{min-height:150px}.controls{grid-template-columns:1fr 1fr}.panel:first-child{grid-column:1/-1}}@media(max-width:460px){.upper{grid-template-columns:1fr}.speaker{min-height:85px}.controls{grid-template-columns:1fr 1fr}}@media(max-height:650px) and (min-width:650px){.speaker{min-height:110px}.glass{min-height:95px}.radio{padding:8px 12px}.front{padding:7px}.brand{margin-bottom:5px}.controls{margin-top:6px}}/* Phase 23A walnut cabinet and transparent embed */
+html,body{background:transparent!important;overflow:hidden!important}
+/* Phase 23C.42: permit vertical scrolling on standalone mobile radio pages.
+   Embedded desktop presentation keeps its original clipped layout. */
+@media (max-width:650px), (pointer:coarse) and (max-height:850px){
+ html,body{overflow-x:hidden!important;overflow-y:auto!important;-webkit-overflow-scrolling:touch;}
+ html{height:auto!important;min-height:100%!important;}
+ body{height:auto!important;min-height:100dvh!important;touch-action:pan-y;}
+ .page{height:auto!important;min-height:0!important;}
+}
+body{padding:0!important;margin:0!important;min-height:0!important;display:block!important}
+.page{width:100%!important;margin:0!important}
+.radio{position:relative;z-index:1;background:radial-gradient(ellipse 22px 85px at 14% 46%,#4b2415a8 0%,#6f3921a0 35%,transparent 75%),radial-gradient(ellipse 16px 65px at 84% 28%,#4e2516a3 0%,transparent 80%),repeating-linear-gradient(177deg,transparent 0 3px,#29130924 4px 5px,transparent 6px 11px),repeating-linear-gradient(6deg,#b27743 0 2px,#8e4c29 4px 7px,#a76539 9px 13px,#6d351f 16px 19px,#a15b32 22px 26px);border-color:#341a0d;box-shadow:inset 0 0 0 3px #cf995f,inset 0 0 0 8px #5a2d19,inset 0 11px 16px #f5c08225,0 15px 28px #0009}
+.front{background:repeating-linear-gradient(174deg,#d4b27e 0 5px,#c6a16b 7px 10px,#d8b785 13px 17px);border-color:#9a683d}
+.panel{background:linear-gradient(115deg,#d8b987,#ba9360 50%,#c7a271)}
+/* TOBS rotary rebuild: a single circular button, a stationary inset face,
+   and a separately rotated indicator. No nested rotating elements. */
+.controls{display:grid;grid-template-columns:1fr 1.15fr;gap:9px}
+.panel:first-child{grid-column:auto}
+.rotary-layout{display:grid;grid-template-columns:86px minmax(0,1fr);align-items:center;column-gap:13px;min-height:105px}
+.rotary-readout{min-width:0;overflow-wrap:anywhere;text-align:left}
+.rotary-readout small{font:700 9px system-ui;letter-spacing:.08em}
+.rotary-readout strong{display:block;font:700 18px Georgia;margin:4px 0}
+.rotary-readout span{font:11px/1.3 system-ui}
+.rotary-hint{text-align:center;font:700 9px system-ui;letter-spacing:.05em;margin-top:4px}
+.rotary{--rotation:-135deg;position:relative;display:block;box-sizing:border-box;flex:none;width:86px;height:86px;min-width:86px;min-height:86px;max-width:86px;max-height:86px;aspect-ratio:1;border:0;border-radius:50%;padding:0;margin:0;line-height:normal;vertical-align:middle;overflow:visible;cursor:grab;touch-action:none;user-select:none;background:conic-gradient(from 225deg,#4c301d,#d3ac70 35deg,#6e4328 95deg,#e3bc79 160deg,#50301e 260deg,#b38a56 315deg,#4c301d);box-shadow:0 3px 7px #2d170b7a,inset 0 0 0 2px #654122}
+.rotary:active{cursor:grabbing}
+.rotary::before{content:"";position:absolute;inset:14%;display:block;border-radius:50%;background:radial-gradient(circle at 35% 30%,#65503e,#2b211a 68%,#17120e);box-shadow:inset 0 0 0 2px #15110e,0 1px 2px #f4d09a60;pointer-events:none}
+.rotary::after{content:"";position:absolute;display:block;top:50%;left:50%;width:4px;height:calc(72% - 10px);border-radius:3px;background:linear-gradient(to bottom,#f0cb86 0 16px,transparent 16px);box-shadow:none;transform:translate(-50%,-50%) rotate(var(--rotation));transform-origin:50% 50%;pointer-events:none}
+.volume-group{display:flex;align-items:center;justify-content:center;gap:15px;margin:9px auto 5px}
+.volume-label{font:700 10px/1.5 system-ui;letter-spacing:.1em;text-align:right}
+.volume-label output{display:block;font:700 14px Georgia}
+.volume-rotary{width:65px;height:65px;min-width:65px;min-height:65px;max-width:65px;max-height:65px}
+.volume-rotary::after{height:calc(72% - 7px);background:linear-gradient(to bottom,#f0cb86 0 12px,transparent 12px)}
+.visually-hidden{position:absolute!important;width:1px!important;height:1px!important;padding:0!important;margin:-1px!important;overflow:hidden!important;clip:rect(0,0,0,0)!important;white-space:nowrap!important;border:0!important}
+.campaign-strip{display:flex;justify-content:center;align-items:center;gap:10px;margin:8px auto 0;padding:7px 12px;width:fit-content;max-width:100%;border:1px solid #805c37;border-radius:9px;background:linear-gradient(110deg,#d8ba89,#b89565);color:#3b2c1d}
+.campaign-caption{font:700 9px system-ui;letter-spacing:.1em}
+.campaign-description{font:10px/1.3 system-ui;max-width:240px}
+.campaign-strip .mode{padding:6px 11px}
+.knob{box-sizing:border-box;position:relative;flex:0 0 auto;border:5px solid transparent!important;outline:0;background:radial-gradient(circle at 35% 30%,#6a4e39,#221d18 67%) padding-box,conic-gradient(from 225deg,#4c301d,#d3ac70 35deg,#6e4328 95deg,#e3bc79 160deg,#50301e 260deg,#b38a56 315deg,#4c301d) border-box!important;box-shadow:inset 0 0 0 2px #1a1614,0 3px 6px #0007,0 0 0 1px #6b4425!important}
+.knob.small{border-width:4px!important}
+.knob[aria-pressed=true]{box-shadow:inset 0 0 0 2px #1a1614,0 3px 6px #0007,0 0 0 1px #d7ad6a!important}
+@media(max-width:650px){.controls{grid-template-columns:1fr 1fr}.rotary-layout{grid-template-columns:65px minmax(0,1fr);gap:7px}.rotary{width:65px;height:65px;min-width:65px;min-height:65px;max-width:65px;max-height:65px}.rotary-readout strong{font-size:14px}.volume-rotary{width:58px;height:58px;min-width:58px;min-height:58px;max-width:58px;max-height:58px}}
+@media(max-width:460px){.controls{grid-template-columns:1fr}.rotary-layout{grid-template-columns:80px minmax(0,1fr)}.rotary{width:80px;height:80px;min-width:80px;min-height:80px;max-width:80px;max-height:80px}.volume-rotary{width:65px;height:65px;min-width:65px;min-height:65px;max-width:65px;max-height:65px}.campaign-strip{flex-wrap:wrap;text-align:center}}
+/* Center the three transport buttons independently of the power knob. */
+.knob-row{display:grid;grid-template-columns:57px minmax(0,1fr) 57px;align-items:center;gap:0;width:100%;flex-wrap:nowrap}
+.knob-row #power{grid-column:1;justify-self:center}
+.transport-buttons{grid-column:2;display:flex;align-items:center;justify-content:center;gap:8px;min-width:0}
+.transport-balance{grid-column:3;width:57px;height:1px;pointer-events:none}
+@media(max-width:650px){.knob-row{grid-template-columns:57px minmax(0,1fr) 57px}.transport-buttons{gap:5px}}
+@media(max-width:460px){.knob-row{grid-template-columns:57px minmax(0,1fr) 57px}.transport-buttons{gap:8px}}
+/* Phase 23A final ergonomic layout: centered glyphs, tighter use of cabinet space. */
+.controls{grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);align-items:stretch;gap:8px}
+.controls>.panel{min-height:0;padding:10px 12px;box-sizing:border-box}
+.controls>.panel>.label{margin-bottom:8px}
+.controls>.panel:first-child{display:flex;flex-direction:column}
+.rotary-layout{grid-template-columns:86px minmax(0,1fr);gap:14px;min-height:0;flex:1;max-width:330px;width:100%;margin:0 auto}
+.rotary-hint{margin:5px 0 0;text-align:center}
+.controls>.panel:nth-child(2){display:grid;grid-template-columns:minmax(0,1fr) 104px;grid-template-rows:auto 1fr auto;column-gap:12px;align-items:center}
+.controls>.panel:nth-child(2)>.label{grid-column:1/-1;align-self:start}
+.knob-row{grid-column:1;grid-row:2;display:flex;justify-content:center;align-items:center;flex-wrap:nowrap;gap:7px;min-width:0;width:100%}
+.knob-row .knob{display:flex;align-items:center;justify-content:center;flex-direction:column;line-height:1.1;flex:0 0 auto;padding:0;text-align:center}
+.knob-row .knob.small{display:grid;place-items:center;width:42px;height:42px;min-width:42px;min-height:42px;line-height:1;padding:0}
+.transport-icon{display:block;position:relative;line-height:1;font-family:Arial,'Segoe UI Symbol',sans-serif;font-size:17px;text-align:center;transform:translateY(-.5px)}
+#play .transport-icon{transform:translate(1px,-.5px)}
+.volume-group{grid-column:2;grid-row:2;display:flex;flex-direction:column-reverse;justify-content:center;align-items:center;gap:5px;margin:0}
+.volume-label{text-align:center}
+.volume-label output{display:inline;margin-left:4px}
+.volume-rotary{width:65px;height:65px}
+.mode-note{grid-column:1/-1;grid-row:3;margin-top:8px;text-align:center}
+@media(max-width:650px){.controls{grid-template-columns:1fr 1fr}.controls>.panel{padding:8px}.controls>.panel:nth-child(2){grid-template-columns:1fr;grid-template-rows:auto auto auto auto;gap:5px}.controls>.panel:nth-child(2)>.label{grid-column:1}.knob-row{grid-row:2;gap:4px}.knob-row .knob{width:47px;height:47px}.knob-row .knob.small{width:37px;height:37px;min-width:37px;min-height:37px}.volume-group{grid-column:1;grid-row:3;flex-direction:row;gap:8px}.mode-note{grid-row:4;margin-top:2px}.rotary-layout{grid-template-columns:65px minmax(0,1fr);gap:8px}}
+@media(max-width:460px){.controls{grid-template-columns:1fr}.controls>.panel:nth-child(2){grid-template-columns:minmax(0,1fr) 92px;grid-template-rows:auto 1fr auto}.controls>.panel:nth-child(2)>.label{grid-column:1/-1}.knob-row{grid-column:1;grid-row:2}.knob-row .knob{width:52px;height:52px}.knob-row .knob.small{width:40px;height:40px;min-width:40px;min-height:40px}.volume-group{grid-column:2;grid-row:2;flex-direction:column-reverse}.mode-note{grid-column:1/-1;grid-row:3}.rotary-layout{grid-template-columns:80px minmax(0,1fr)}}
+/* Pause bars use geometric CSS instead of an off-center font glyph. */
+#play .transport-icon{transform:none;display:grid;place-items:center;width:20px;height:20px;line-height:1}
+#play:not(.is-paused) .transport-icon{padding-left:2px;box-sizing:border-box}
+#play.is-paused .transport-icon::before{content:"";display:block;width:14px;height:16px;background:linear-gradient(to right,#f4dcac 0 5px,transparent 5px 9px,#f4dcac 9px 14px);border-radius:1px}
+.program-guide{margin-top:7px;padding:6px 9px;border:1px solid #806344;border-radius:4px;background:#201a1480;text-align:center;display:flex;flex-direction:column;gap:2px}.program-guide b{font:700 8px/1.3 system-ui;letter-spacing:.15em;color:#c9aa76}.program-guide span{font:700 12px/1.3 Georgia,serif;color:#f5e2ba}.program-guide small{font:9px/1.4 system-ui;color:#d2bea0}.radio:not(.on) .program-guide{opacity:.58}/* Phase 23B stability: readout text changes must not resize the finished cabinet. */
+.dial-housing{min-width:0}
+.station-name{height:44px;min-height:44px;display:flex;align-items:center;justify-content:center;overflow-wrap:anywhere}
+.station-info{height:36px;min-height:36px;display:flex;align-items:center;justify-content:center;overflow-wrap:anywhere}
+.program-guide{height:80px;min-height:80px;justify-content:center;overflow-wrap:anywhere}
+.program-guide span{line-height:1.3}
+.program-guide small{line-height:1.4}
+.mode-note{min-height:30px;display:flex;align-items:center;justify-content:center;overflow-wrap:anywhere}
+@media(max-width:460px){
+.station-name{height:54px;min-height:54px}
+.station-info{height:42px;min-height:42px}
+.program-guide{height:95px;min-height:95px}
+.mode-note{min-height:42px}
+}
+.campaign-strip{flex-wrap:wrap}.campaign-description{max-width:260px}
+/* Power action is deliberately more prominent, with no size or layout changes. */
+.knob-row #power{color:#fff0c8!important;font:800 10px/1.12 system-ui;letter-spacing:.025em;text-shadow:0 1px 2px #110e0c,0 0 7px #f4c97788;background:radial-gradient(circle at 40% 29%,#735238,#281e18 70%) padding-box,conic-gradient(from 225deg,#694423,#f4d48d 50deg,#b78a4b 110deg,#fff0c7 175deg,#875322 270deg,#e4b66f 340deg,#694423) border-box!important;box-shadow:inset 0 0 0 2px #2e2015,0 0 0 2px #d7aa5b,0 3px 8px #0009!important}
+.knob-row #power[aria-pressed=true]{background:radial-gradient(circle at 38% 28%,#64734b,#29331f 74%) padding-box,conic-gradient(from 225deg,#675028,#f2d38e 50deg,#a47d3f 110deg,#f9e2a4 175deg,#745425 270deg,#d3b678 340deg,#675028) border-box!important;box-shadow:inset 0 0 0 2px #1a2717,0 0 0 2px #e2c681,0 0 11px #dfc37955,0 3px 8px #0009!important}
+.knob-row #power:hover{filter:brightness(1.12)}
+.knob-row #power:focus-visible{outline:3px solid #f9d28d;outline-offset:5px}
+.local-music-controls{display:flex;align-items:center;justify-content:center;gap:9px;flex-wrap:wrap;margin-top:12px}
+.local-music-button{padding:8px 12px;border:1px solid #ac915d;border-radius:4px;background:linear-gradient(180deg,#e4d0a2,#bca06b);color:#28210f;font:700 11px/1.2 Georgia,serif;letter-spacing:.07em;cursor:pointer;user-select:none;box-shadow:0 2px 4px #0004}
+.local-music-button:hover{filter:brightness(1.08)}
+.local-music-button:focus-within{outline:2px solid #f1d6a4}
+#personalMusicInput{position:absolute;width:1px;height:1px;opacity:0;overflow:hidden;pointer-events:none}
+.local-music-note{font:11px/1.35 Georgia,serif;color:#ead8b1;max-width:300px;text-align:center}
+</style></head><body><main class="page">
+<div class="radio-assembly"><section class="radio" id="radio" aria-label="1940s War Room tabletop radio"><div class="top-trim"></div><div class="brand"><strong>T.O.B.S.</strong><small>TRANS-OCEANIC BROADCASTING SYSTEM · 1936–1945</small></div><div class="front"><div class="upper"><div class="speaker" aria-hidden="true"></div><div class="dial-housing"><div class="dial-title">WORLD SERVICE · FM DIAL</div><div class="glass"><div class="dial-frequencies"><span>80</span><span>88</span><span>96</span><span>105 MHz</span></div><div class="dial-track"><div class="needle" id="needle"></div></div><div class="dial-foot">LONDON · PARIS · MOSCOW · TOKYO · NEW YORK</div></div><div class="station-name" id="station" aria-live="polite">RECEIVER STANDBY</div><div class="station-info" id="description">Turn the power knob to illuminate the dial.</div><div class="indicator" id="signal">● POWER OFF</div><div id="programGuide" class="program-guide" aria-live="polite"><b>PROGRAM GUIDE</b><span id="programTitle">Awaiting transmission</span><small id="programDetails">Period-inspired programming preview</small></div></div></div>
+<div class="controls"><div class="panel"><div class="label">STATION TUNING</div><div class="rotary-layout"><button id="stationDial" class="rotary" type="button" role="slider" aria-label="Station tuning rotary dial" aria-valuemin="1" aria-valuemax="65" aria-valuenow="1"></button><div class="rotary-readout"><small>FREQUENCY</small><strong id="stationReadout">95.7 MHz</strong><span id="stationLabel">WRS Victory Ballroom</span></div></div><select id="country" class="visually-hidden" aria-label="Select station"><option value="Afghanistan">80.1 · Radio Kabul</option><option value="Switzerland">80.4 · Alpine Wireless</option><option value="Yunnan">80.6 · Kunming Radio</option><option value="Estonia">81.1 · Tallinn Radio</option><option value="Mexico">81.6 · Radio México</option><option value="Argentina">81.8 · Radio del Plata</option><option value="Turkey">82.1 · Ankara Radio</option><option value="Sichuan Clique">82.3 · Sichuan Provincial Radio</option><option value="Japan">82.6 · Sakura Denpa</option><option value="Ethiopia">82.8 · Addis Ababa Wireless</option><option value="Netherlands">83.3 · Hilversum Wireless</option><option value="Australia">83.5 · Southern Cross Wireless</option><option value="Northeastern Army">84.0 · Northeast Frontier Signal</option><option value="Finland">84.5 · Helsinki Radio</option><option value="New Zealand">85.0 · Kiwi Coast Radio</option><option value="Aussa">85.2 · Aussa Desert Signal</option><option value="Shanxi">85.7 · Taiyuan Wireless</option><option value="Norway">86.7 · Oslo Wireless</option><option value="Austria">86.9 · Wiener Funkhaus</option><option value="Uruguay">87.2 · Radio Montevideo</option><option value="Sinkiang">87.4 · Ürümqi Radio</option><option value="United Kingdom">88.3 · Albion Home Service</option><option value="Paraguay">88.4 · Asunción Radio</option><option value="Belgium">88.6 · Radio Bruxelles</option><option value="Yugoslavia">88.9 · Belgrade Wireless</option><option value="Khotan Ma">89.1 · Khotan Frontier Radio</option><option value="Poland">89.5 · Polskie Echo</option><option value="Greece">89.6 · Athens Wireless</option><option value="Philippines">90.1 · Manila Wireless</option><option value="Qinghai Ma">90.8 · Qinghai Highland Signal</option><option value="France">91.2 · La Voix de Paris</option><option value="Hungary">91.3 · Budapest Radio</option><option value="British Raj / India">92.0 · Delhi Wireless Service</option><option value="Gansu Ma">92.5 · Lanzhou Wireless</option><option value="Iceland">93.0 · Reykjavík Wireless</option><option value="Portugal">93.5 · Rádio Lisboa</option><option value="Bulgaria">93.7 · Sofia Radio</option><option value="Ningxia Ma">94.2 · Ningxia Frontier Radio</option><option value="Iran">94.7 · Tehran Radio</option><option value="Romania">95.2 · București Radio</option><option value="Canada">95.4 · Maple Leaf Broadcasting</option><option value="United States">95.7 · WRS Victory Ballroom</option><option value="Hebei-Chahar">95.9 · North China Wireless</option><option value="Iraq">96.4 · Baghdad Wireless</option><option value="Siam / Thailand">96.9 · Bangkok Wireless</option><option value="Chile">97.1 · Radio Santiago</option><option value="Germany">97.4 · Berliner Tanzorchester</option><option value="Shandong Clique">97.6 · Jinan Regional Radio</option><option value="Italy">98.1 · Radio Roma</option><option value="South Africa">98.6 · Cape Town Radio</option><option value="China (Nationalist)">98.8 · Nanjing Central Wireless</option><option value="Congo">99.3 · Congo River Wireless</option><option value="Communist China">100.5 · Yan'an People's Signal</option><option value="Czechoslovakia">101.0 · Praha Radioklub</option><option value="Brazil">101.3 · Rádio Carioca</option><option value="Latvia">101.5 · Rīga Radio</option><option value="Spain">102.0 · Radio Madrid</option><option value="Guangxi Clique">102.2 · Guangxi Regional Radio</option><option value="Denmark">102.7 · København Radio</option><option value="Soviet Union">103.1 · Radio Krasnaya Zvezda</option><option value="Lithuania">103.2 · Kaunas Wireless</option><option value="Sweden">103.7 · Stockholm Wireless</option><option value="Guangdong Clique">103.9 · Pearl River Wireless</option><option value="Dutch East Indies / Indonesia">104.4 · Batavia Wireless</option><option value="Manchukuo">104.9 · Hsinking Radio</option></select><div class="rotary-hint">TURN TO TUNE · CLICK TO ADVANCE</div></div><div class="panel"><div class="label">BROADCAST CONTROLS</div><div class="knob-row"><button class="knob" id="power" type="button" aria-pressed="false" aria-label="Power on radio" title="Power on the receiver">POWER<br>ON</button><button class="knob small" id="rewind" type="button" aria-label="Previous track"><span class="transport-icon">⏮</span></button><button class="knob small" id="play" type="button" aria-label="Play" aria-pressed="false"><span class="transport-icon">▶</span></button><button class="knob small" id="skip" type="button" aria-label="Next track"><span class="transport-icon">⏭</span></button></div><div class="volume-group"><span class="volume-label">VOLUME <output id="volumeValue">45%</output></span><button id="volumeDial" class="rotary volume-rotary" type="button" role="slider" aria-label="Volume rotary dial" aria-valuemin="0" aria-valuemax="100" aria-valuenow="45"></button><input id="volume" class="visually-hidden" type="range" min="0" max="100" value="45"></div><div class="mode-note" id="playbackNote">Preview only — no audio files loaded.</div><div class="local-music-controls"><label class="local-music-button" for="personalMusicInput">LOAD PERSONAL MUSIC</label><input type="file" id="personalMusicInput" multiple accept=".mp3,audio/mpeg" aria-label="Load MP3 files from your device into this private listening session"><span id="personalMusicNote" class="local-music-note">Private browser playback · files never uploaded</span></div></div></div><div class="campaign-strip"><span class="campaign-caption">CAMPAIGN TUNING</span><button id="mode" class="mode" type="button" aria-pressed="true">AUTO</button><span id="modeNote" class="campaign-description">AUTO will follow the campaign country once integrated.</span></div></div></section><div class="feet" aria-hidden="true"><span></span><span></span></div></div><p class="note"></p></main>
+<script>(()=>{'use strict';const $=id=>document.getElementById(id),broadcasts={"Afghanistan":["Kabul Evening Dispatch","Mountain folk melodies and regional news"],"Switzerland":["Alpine Night Service","Alpine folk music and neutral-country bulletins"],"Yunnan":["Kunming Frontier Hour","Southwestern folk songs and provincial dispatches"],"Estonia":["Baltic Evening Review","Choral music and Tallinn cultural notices"],"Mexico":["Mexico City Serenade","Ranchera ballads and dance orchestra selections"],"Argentina":["Buenos Aires After Dark","Tango orchestras and late-night dance music"],"Turkey":["Ankara Cultural Hour","Anatolian folk airs and civic bulletins"],"Sichuan Clique":["Sichuan River Hour","Regional opera melodies and inland dispatches"],"Japan":["Sakura Evening Concert","Traditional instruments and popular song selections"],"Ethiopia":["Addis Highland Hour","Highland melodies and capital dispatches"],"Netherlands":["Hilversum Dance Salon","Dutch dance bands and news summaries"],"Australia":["Southern Cross Revue","Australian dance orchestras and home-front news"],"Northeastern Army":["Frontier Wireless Review","Northern regional songs and frontier reports"],"Finland":["Helsinki Evening Service","Finnish tangos and orchestral selections"],"New Zealand":["Kiwi Coast Concert","Pacific dance bands and island news"],"Aussa":["Desert Signal Hour","Desert caravan songs and regional notices"],"Shanxi":["Taiyuan Evening Review","Northern opera excerpts and provincial bulletins"],"Norway":["Oslo Northern Lights","Norwegian folk tunes and coastal news"],"Austria":["Vienna Salon Orchestra","Viennese waltzes and concert selections"],"Uruguay":["Montevideo Tango Hour","Río de la Plata tango and evening news"],"Sinkiang":["Ürümqi Caravan Hour","Central Asian folk melodies and route notices"],"United Kingdom":["Albion Dance Hall","British dance bands and wartime bulletins"],"Paraguay":["Asunción Folk Review","Paraguayan polkas and local dispatches"],"Belgium":["Bruxelles Concert Hall","Belgian light orchestras and city bulletins"],"Yugoslavia":["Belgrade Folk Ensemble","Balkan folk ensembles and regional reports"],"Khotan Ma":["Khotan Caravan Review","Oasis-region melodies and frontier dispatches"],"Poland":["Warsaw Dance Archive","Interwar Polish tango and orchestral favorites"],"Greece":["Athens Evening Melodies","Rebetiko-inspired selections and harbor news"],"Philippines":["Manila Evening Serenade","Kundiman and radio-era popular songs"],"Qinghai Ma":["Highland Signal Review","Highland folk selections and regional bulletins"],"France":["Paris Chanson Hour","French chanson and café orchestra favorites"],"Hungary":["Budapest Danube Salon","Hungarian dance music and orchestral airs"],"British Raj / India":["Delhi Evening Service","Hindustani classical selections and news"],"Gansu Ma":["Lanzhou Silk Road Hour","Northwestern melodies and provincial dispatches"],"Iceland":["Reykjavík Northern Hour","Icelandic folk arrangements and fishing news"],"Portugal":["Lisbon Fado Evening","Fado vocals and maritime bulletins"],"Bulgaria":["Sofia Folk Radio","Bulgarian folk dances and capital bulletins"],"Ningxia Ma":["Ningxia Frontier Hour","Northwestern folk themes and local dispatches"],"Iran":["Tehran Evening Concert","Persian classical music and cultural notices"],"Romania":["Bucharest Ballroom","Romanian dance orchestras and evening news"],"Canada":["Maple Leaf Dance Hour","Canadian swing orchestras and national bulletins"],"United States":["Victory Ballroom","American swing, jazz and big-band selections"],"Hebei-Chahar":["North China Evening Wire","Northern opera songs and regional reports"],"Iraq":["Baghdad River Service","Maqam-inspired music and city dispatches"],"Siam / Thailand":["Bangkok Cultural Hour","Thai classical ensembles and local bulletins"],"Chile":["Santiago Radio Revue","Chilean folk songs and late-evening reports"],"Germany":["Berlin Concert Service","Period orchestral and dance music selections"],"Shandong Clique":["Jinan Provincial Hour","Shandong folk music and regional notices"],"Italy":["Roma Evening Orchestra","Italian popular songs and salon ensembles"],"South Africa":["Cape Town Harbor Hour","Dance orchestras and port-city bulletins"],"China (Nationalist)":["Nanjing Central Review","Chinese orchestral songs and national news"],"Congo":["Congo River Signals","Regional musical traditions and river dispatches"],"Communist China":["Yan'an Cultural Service","Revolutionary-era folk arrangements and bulletins"],"Czechoslovakia":["Prague Radio Salon","Czech dance ensembles and cultural reviews"],"Brazil":["Carioca Samba Hour","Rio samba orchestras and city news"],"Latvia":["Rīga Evening Concert","Baltic choral and chamber music selections"],"Spain":["Madrid Night Revue","Spanish guitar, copla and evening bulletins"],"Guangxi Clique":["Guangxi Regional Review","Southern folk tunes and provincial notices"],"Denmark":["Copenhagen Radio Salon","Danish jazz bands and cultural bulletins"],"Soviet Union":["Red Star Concert Hour","Soviet-era orchestral and folk selections"],"Lithuania":["Kaunas Cultural Review","Lithuanian folk arrangements and radio notices"],"Sweden":["Stockholm Evening Jazz","Swedish dance bands and public bulletins"],"Guangdong Clique":["Pearl River Songbook","Cantonese opera airs and port news"],"Dutch East Indies / Indonesia":["Batavia Island Service","Kroncong and island-wide dispatches"],"Manchukuo":["Hsinking Evening Service","Regional ensembles and local radio bulletins"]};let power=false,mode='auto',campaignCountry=null;const options=Array.from($('country').options);$('country').value='United States';let playing=false,track=0,activeCountry='',audioMessage='No recordings have been loaded.',playbackGeneration=0;
+const playlists=Object.create(null),localPlaylists=Object.create(null),audio=new Audio();
+const stationBroadcasts=new Map(),trackDurations=new Map(),unavailableByStation=new Map();let pendingSeek=null,autoplayBlocked=false;
+// Phase 23B.7: atmosphere is integrated into the receiver, never user-toggled.
+// A continuously looping, band-limited noise source avoids clicks from starting
+// and stopping short random samples. Only its amplitude fades during tuning.
+let fxContext=null,staticGain=null,noiseSource=null,atmosphereReady=false;
+function initializeAtmosphere(){
+ if(fxContext)return fxContext;
+ const Context=window.AudioContext||window.webkitAudioContext;
+ if(!Context)return null;
+ try{
+  const ctx=new Context();
+  // Phase 23R.5: Never route cross-origin archive media through a
+  // MediaElementAudioSourceNode without verified CORS. Browsers output
+  // SILENCE for non-CORS media routed through Web Audio even when play()
+  // succeeds and currentTime advances. Keep the HTML audio element's
+  // native output path; Web Audio is used only for locally generated static.
+  // This preserves external streaming without requiring archive CORS headers.
+  const noise=ctx.createBuffer(1,Math.ceil(ctx.sampleRate*2),ctx.sampleRate);
+  const data=noise.getChannelData(0);
+  for(let i=0;i<data.length;i++)data[i]=Math.random()*2-1;
+  const loop=ctx.createBufferSource(),high=ctx.createBiquadFilter(),low=ctx.createBiquadFilter(),gain=ctx.createGain();
+  high.type='highpass';high.frequency.value=350;
+  low.type='lowpass';low.frequency.value=3200;
+  gain.gain.value=0;
+  loop.buffer=noise;loop.loop=true;
+  loop.connect(high);high.connect(low);low.connect(gain);gain.connect(ctx.destination);
+  loop.start();
+  fxContext=ctx;staticGain=gain;noiseSource=loop;atmosphereReady=true;
+  return ctx;
+ }catch(error){return null}
+}
+function activateAtmosphere(){
+ const ctx=initializeAtmosphere();
+ if(ctx&&ctx.state==='suspended')void ctx.resume().catch(()=>{});
+ return ctx;
+}
+function silenceStatic(){
+ if(!fxContext||!staticGain)return;
+ const t=fxContext.currentTime,g=staticGain.gain;
+ g.cancelScheduledValues(t);g.setValueAtTime(g.value,t);
+ g.linearRampToValueAtTime(0,t+.12);
+}
+function tuningStatic(){
+ if(!power||!staticGain||!fxContext||fxContext.state!=='running')return;
+ const level=Number($('volume').value)/100*.055;
+ if(level<=0){silenceStatic();return}
+ const t=fxContext.currentTime,g=staticGain.gain;
+ // Repeated turning extends one smooth hiss instead of retriggering a click.
+ g.cancelScheduledValues(t);g.setValueAtTime(g.value,t);
+ g.linearRampToValueAtTime(level,t+.07);
+ g.setValueAtTime(level,t+.14);
+ g.setTargetAtTime(0,t+.14,.18);
+}
+audio.preload='none';audio.volume=Number($('volume').value)/100;
+function stationPlaylist(){const country=$('country').value;return [...(playlists[country]||[]),...(localPlaylists[country]||[])]}
+function stopAudio(){
+ playbackGeneration++;audio.pause();audio.removeAttribute('src');audio.load();playing=false;track=0;pendingSeek=null;
+}
+function rememberBroadcast(){
+ if(!activeCountry||!audio.getAttribute('src'))return;
+ const state=stationBroadcasts.get(activeCountry);
+ if(state){state.position=Number.isFinite(audio.currentTime)?audio.currentTime:state.position;state.at=Date.now()}
+}
+function checkStation(){
+ const country=$('country').value;
+ if(country===activeCountry)return;
+ rememberBroadcast();stopAudio();activeCountry=country;
+ const list=stationPlaylist();
+ if(list.length){
+  let state=stationBroadcasts.get(country);
+  if(!state){state={index:Math.floor(Math.random()*list.length),position:0,at:Date.now(),fresh:true};stationBroadcasts.set(country,state)}
+  track=state.index%list.length;
+ }
+ tuningStatic();
+ audioMessage=list.length?'Tuned in · receiving '+country+'…':'No broadcast recording for this station yet.';
+ if(power&&list.length)void playCurrent();
+}
+// Phase 23R.1: The manifest is the curated list of tracks. Earlier code
+// allowed only a handful of historic external URLs, silently discarding
+// later manifest entries. Restrict external media to known archive hosts
+// instead of maintaining an out-of-sync, hand-written URL allowlist.
+// This is an integration fix, NOT a claim of source availability or rights.
+function mediaUrl(source){
+ if(typeof source!=='string')return null;
+ if(/^audio\/[\w.\-/]+\.(?:mp3|ogg|wav)$/i.test(source)&&!source.split('/').includes('..')){
+  const url=new URL(source,location.href),root=new URL('audio/',location.href);
+  return url.origin===root.origin&&url.pathname.startsWith(root.pathname)?url.href:null;
+ }
+ let url;
+ try{url=new URL(source)}catch{return null}
+ if(url.protocol!=='https:'||url.username||url.password||url.port||url.search||url.hash)return null;
+ if(url.hostname==='upload.wikimedia.org'&&url.pathname.startsWith('/wikipedia/commons/'))return url.href;
+ if(url.hostname==='commons.wikimedia.org'&&url.pathname.startsWith('/wiki/Special:Redirect/file/'))return url.href;
+ if(url.hostname==='tile.loc.gov'&&/^\/storage-services\/public\/navcc\/ihas-[0-9]+\/ihas-[0-9]+\.mp3$/.test(url.pathname))return url.href;
+ if(url.hostname==='data.labs.loc.gov'&&/^\/jukebox\/audio\/jukebox-[0-9]+_[0-9]+\.mp3$/.test(url.pathname))return url.href;
+ return null;
+}
+function loadLibrary(data){
+ if(!data||data.version!==1||!data.stations||typeof data.stations!=='object'||Array.isArray(data.stations))throw Error('Invalid audio manifest');
+ for(const country of options.map(o=>o.value)){
+  const list=data.stations[country];
+  if(!Array.isArray(list)){delete playlists[country];continue}
+  playlists[country]=list.slice(0,100).map(item=>{
+   const url=mediaUrl(item?.src);
+   return url&&typeof item.title==='string'&&item.title.trim()?{url,title:item.title.trim().slice(0,100)}:null;
+  }).filter(Boolean);
+ }
+ checkStation();if(!playing)audioMessage=stationPlaylist().length?'Station ready · press POWER ON to listen.':'No recording available for this station.';render();if(power&&stationPlaylist().length)void playCurrent();
+}
+// Personal music is browser-only: chosen files become temporary object URLs.
+// No files, metadata, or content are uploaded, pushed to GitHub or stored on server.
+const personalMusicUrls=[];
+function musicCountry(name){
+ const n=name.toLowerCase();
+ if(n.includes('bing crosby')||n.includes('boogie woogie')||n.includes('over there'))return 'United States';
+ if(n.includes('firth of forth'))return 'United Kingdom';
+ if(n.includes('erika')||n.includes('teufelslied')||n.includes('drei lilien')||n.includes('machtigste')||n.includes('mächtigste'))return 'Germany';
+ return $('country').value;
+}
+$('personalMusicInput').addEventListener('change',event=>{
+ const files=Array.from(event.target.files||[]);
+ let added=0,firstCurrentIndex=null;
+ const counts=new Map();
+ const active=$('country').value;
+ for(const file of files){
+  if(!/\.mp3$/i.test(file.name)||file.size<1000||file.size>150000000)continue;
+  const country=musicCountry(file.name);
+  if(!stationByCountry.has(country))continue;
+  const publicCount=(playlists[country]||[]).length;
+  const privateCount=(localPlaylists[country]||[]).length;
+  if(country===active&&firstCurrentIndex===null)firstCurrentIndex=publicCount+privateCount;
+  const url=URL.createObjectURL(file);
+  personalMusicUrls.push(url);
+  const cleanTitle=file.name.replace(/\.mp3$/i,'').replace(/[_-]{2,}/g,' ').trim().slice(0,115);
+  (localPlaylists[country]||(localPlaylists[country]=[])).push({title:cleanTitle+' · personal file',url});
+  counts.set(country,(counts.get(country)||0)+1);
+  added++;
+ }
+ event.target.value='';
+ if(!added){
+  $('personalMusicNote').textContent='No MP3s loaded. Select extracted MP3 files (not the RAR archive).';
+  render();
+  return;
+ }
+ const summary=Array.from(counts.entries()).map(([country,n])=>country+': '+n).join(' · ');
+ $('personalMusicNote').textContent=added+' personal MP3(s) loaded — '+summary+' · browser only, never uploaded';
+ // A previously empty tuned station should immediately play the newly loaded
+ // genuine user file, rather than retaining a remembered silent-station state.
+ if(firstCurrentIndex!==null&&!playing&&power){
+  const country=$('country').value;
+  stationBroadcasts.set(country,{index:firstCurrentIndex,position:0,at:Date.now(),fresh:true});
+  void playCurrent();
+ }else{
+  render();
+ }
+});
+fetch(new URL('audio-manifest.json',location.href),{cache:'no-cache'}).then(response=>{if(!response.ok)throw Error('Audio manifest unavailable');return response.json()}).then(loadLibrary).catch(()=>{audioMessage='No recordings have been loaded.';render()});
+async function playCurrent(){
+ if(!power){audioMessage='Turn the radio power on first.';render();return}
+ const list=stationPlaylist();if(!list.length){audioMessage='No broadcast recording for this station yet.';render();return}
+ activateAtmosphere();
+ const country=$('country').value;
+ let state=stationBroadcasts.get(country);
+ if(!state){state={index:Math.floor(Math.random()*list.length),position:0,at:Date.now(),fresh:true};stationBroadcasts.set(country,state)}
+ track=state.index%list.length;
+ const item=list[track],generation=++playbackGeneration;
+ const cached=trackDurations.get(item.url);
+ let target=state.fresh?null:Math.max(0,state.position+(Date.now()-state.at)/1000);
+ if(cached&&target!==null&&target>=cached){
+  const steps=Math.max(1,Math.floor(target/cached));track=(track+steps)%list.length;
+  state.index=track;state.position=0;state.at=Date.now();state.fresh=true;target=null;
+ }
+ const selected=list[track];
+ pendingSeek={generation,country,url:selected.url,target:state.fresh?null:target};
+ if(audio.src!==selected.url){audio.src=selected.url;audio.load()}else if(audio.readyState>=1)seekIntoBroadcast();
+ try{
+  await audio.play();
+  if(generation!==playbackGeneration||!power||country!==$('country').value)return;
+  playing=true;autoplayBlocked=false;audioMessage='Stream started · checking audio progress: '+selected.title;
+ }catch(error){
+  if(generation!==playbackGeneration)return;
+  playing=false;autoplayBlocked=error?.name==='NotAllowedError';
+  audioMessage=autoplayBlocked?'Press Play once to enable browser audio.':'Playback unavailable. Check the recording or browser settings.';
+ }
+ render();
+}
+function seekIntoBroadcast(){
+ const request=pendingSeek;
+ if(!request||request.generation!==playbackGeneration||request.country!==$('country').value)return;
+ const item=stationPlaylist()[track];if(!item||item.url!==request.url)return;
+ const duration=audio.duration;if(!Number.isFinite(duration)||duration<=0)return;
+ trackDurations.set(item.url,duration);
+ const state=stationBroadcasts.get(request.country);if(!state)return;
+ const offset=request.target===null?Math.random()*Math.max(0,duration-1):request.target%duration;
+ try{audio.currentTime=Math.max(0,Math.min(duration-.05,offset))}catch(error){return}
+ state.position=audio.currentTime;state.at=Date.now();state.fresh=false;pendingSeek=null;
+}
+audio.addEventListener('loadedmetadata',seekIntoBroadcast);
+// Phase 23R.2: Do not equate a resolved play() promise with audible progress.
+// A source may appear to start but stall without producing a playable stream.
+let lastProgressAt=0,lastProgressTime=0;
+audio.addEventListener('timeupdate',()=>{
+ if(!power||audio.paused||!playing)return;
+ if(audio.currentTime>lastProgressTime+0.15){
+  lastProgressTime=audio.currentTime;lastProgressAt=Date.now();
+  if(audioMessage.startsWith('Stream started')||audioMessage.startsWith('Buffering')){
+   const item=stationPlaylist()[track];audioMessage='Stream advancing · '+(item?.title||'recording');render();
+  }
+ }
+});
+audio.addEventListener('waiting',()=>{
+ if(power&&!audio.paused){audioMessage='Buffering · stream has not resumed';render()}
+});
+audio.addEventListener('stalled',()=>{
+ if(power&&!audio.paused){audioMessage='Stream stalled · archive may be unavailable';render()}
+});
+
+function pauseAudio(message){
+ rememberBroadcast();playbackGeneration++;audio.pause();playing=false;audioMessage=message;render();
+}
+function changeTrack(delta){
+ const list=stationPlaylist();
+ if(!list.length){audioMessage='No recordings available to skip.';render();return}
+ playbackGeneration++;audio.pause();playing=false;track=(track+delta+list.length)%list.length;
+ stationBroadcasts.set($('country').value,{index:track,position:0,at:Date.now(),fresh:true});
+ audio.removeAttribute('src');audio.load();audioMessage='Tuning · '+list[track].title;
+ if(power)void playCurrent();else render();
+}
+audio.addEventListener('ended',()=>{
+ const list=stationPlaylist();
+ if(!list.length){playing=false;render();return}
+ // The station keeps broadcasting continuously, starting the next recording at its beginning.
+ track=(track+1)%list.length;
+ stationBroadcasts.set($('country').value,{index:track,position:0,at:Date.now(),fresh:false});
+ playbackGeneration++;playing=false;audio.removeAttribute('src');audio.load();
+ if(power)void playCurrent();else render();
+});
+// Phase 23R.3: One failure path for every station and every audio source.
+// A broken or indefinitely buffering stream must not be reported as playable.
+let attemptedStreamAt=0,attemptedStreamUrl='';
+function failCurrentRecording(reason){
+ if(!power||!audio.getAttribute('src'))return;
+ const country=$('country').value,list=stationPlaylist();
+ const selected=list[track],url=selected?.url;
+ if(!url||audio.src!==url)return;
+ let failed=unavailableByStation.get(country);
+ if(!failed){failed=new Set();unavailableByStation.set(country,failed)}
+ failed.add(url);
+ let alternative=-1;
+ for(let offset=1;offset<list.length;offset++){
+  const idx=(track+offset)%list.length;
+  if(!failed.has(list[idx].url)){alternative=idx;break}
+ }
+ if(alternative>=0){changeTrack(alternative-track);return}
+ playbackGeneration++;playing=false;audio.pause();
+ audioMessage='Station unavailable · '+reason+' · '+failed.size+' recording(s) failed';
+ render();
+}
+audio.addEventListener('error',()=>failCurrentRecording('audio source error'));
+// Keep the watchdog attached to the active media element, regardless of station.
+// Allow 20s for first audio progress and 25s between progress updates.
+setInterval(()=>{
+ if(!power||audio.paused||!audio.getAttribute('src'))return;
+ const now=Date.now(),url=audio.src;
+ if(url!==attemptedStreamUrl){attemptedStreamUrl=url;attemptedStreamAt=now;lastProgressAt=0;lastProgressTime=0;return}
+ if(audio.currentTime>lastProgressTime+0.15){lastProgressTime=audio.currentTime;lastProgressAt=now;return}
+ if(!attemptedStreamAt)attemptedStreamAt=now;
+ if(!lastProgressAt&&now-attemptedStreamAt>20000)failCurrentRecording('no playback progress after 20 seconds');
+ else if(lastProgressAt&&now-lastProgressAt>25000)failCurrentRecording('playback stalled for 25 seconds');
+},2500);
+audio.addEventListener('pause',()=>{if(playing&&audio.paused){playing=false;render()}});
+window.addEventListener('pagehide',()=>{playbackGeneration++;audio.pause();silenceStatic();playing=false});
+const stationByCountry=new Map(options.map((option,index)=>[option.value,index]));
+function tuneCampaign(){
+ if(mode!=='auto'||!campaignCountry)return false;
+ const index=stationByCountry.get(campaignCountry);
+ if(index===undefined)return false;
+ $('country').selectedIndex=index;
+ return true;
+}
+window.addEventListener('message',event=>{
+ if(event.origin!=='https://mrramborex.github.io'||event.source!==window.parent||event.data?.type!=='warroom-dev-campaign-country')return;
+ campaignCountry=typeof event.data.country==='string'&&stationByCountry.has(event.data.country)?event.data.country:null;
+ tuneCampaign();render();
+});
+function render(){checkStation();let n=$('country').selectedIndex,o=options[n];$('radio').classList.toggle('on',power);$('station').textContent=power?o.text:'RECEIVER STANDBY';$('description').textContent=power?o.value+' · International radio identification':'Turn the power knob to illuminate the dial.';const program=broadcasts[o.value]||['World Service','Period-inspired radio selections'];$('programTitle').textContent=power?program[0]:'Awaiting transmission';$('programDetails').textContent=power?program[1]+' · '+(stationPlaylist().length?'recording available':'programming concept'):'Period-inspired programming preview';$('signal').textContent=!power?'● POWER OFF':playing?'● RECEIVING · AUDIO':'● RECEIVER ON · STANDBY';$('power').innerHTML=power?'POWER<br>OFF':'POWER<br>ON';$('power').setAttribute('aria-label',power?'Power off radio':'Power on radio');$('power').title=power?'Power off the receiver':'Power on the receiver';$('power').setAttribute('aria-pressed',String(power));$('needle').style.setProperty('--position',(7+n/(options.length-1)*86)+'%');$('mode').textContent=mode.toUpperCase();$('mode').setAttribute('aria-pressed',String(mode==='auto'));$('modeNote').textContent=mode==='auto'?(campaignCountry?'AUTO · Following '+campaignCountry:'AUTO · Awaiting campaign country') :'MANUAL · Select any of 65 stations.';$('stationReadout').textContent=o.text.split(' · ')[0]+' MHz';$('stationLabel').textContent=o.text.split(' · ').slice(1).join(' · ');$('stationDial').style.setProperty('--rotation',(-135+n/(options.length-1)*270)+'deg');$('stationDial').setAttribute('aria-valuenow',String(n+1));$('stationDial').setAttribute('aria-valuetext',o.text);$('volumeDial').style.setProperty('--rotation',(-135+Number($('volume').value)*2.7)+'deg');$('volumeDial').setAttribute('aria-valuenow',$('volume').value);$('play').classList.toggle('is-paused',playing);$('play').querySelector('.transport-icon').textContent=playing?'':'▶';$('play').setAttribute('aria-label',playing?'Pause':'Play');$('play').setAttribute('aria-pressed',String(playing));$('playbackNote').textContent=audioMessage}
+$('power').addEventListener('click',()=>{power=!power;if(!power){rememberBroadcast();stopAudio();silenceStatic();audioMessage='Receiver powered off.'}else{activateAtmosphere();tuningStatic();audioMessage=stationPlaylist().length?'Tuning into the live broadcast…':'Receiver on · no recording loaded.';if(stationPlaylist().length)void playCurrent()}render()});$('country').addEventListener('change',()=>{mode='manual';render()});$('mode').addEventListener('click',()=>{mode=mode==='auto'?'manual':'auto';tuneCampaign();render()});function volume(v){$('volume').value=Math.max(0,Math.min(100,v));$('volumeValue').textContent=$('volume').value+'%';audio.volume=Number($('volume').value)/100;if(audio.volume===0)silenceStatic();render()}$('volume').addEventListener('input',()=>volume(+$('volume').value));function attachRotary(id,min,max,read,apply,step){
+ const el=$(id);let start=null,moved=false,lastAngle=null,dragValue=min;
+ const clamp=v=>Math.max(min,Math.min(max,v));
+ function pointerAngle(e){
+  const b=el.getBoundingClientRect(),x=e.clientX-b.left-b.width/2,y=e.clientY-b.top-b.height/2;
+  // Ignore the small center point where pointer angles are unstable.
+  if(Math.hypot(x,y)<Math.min(b.width,b.height)*0.11)return null;
+  return (Math.atan2(y,x)*180/Math.PI+90+360)%360;
+ }
+ el.addEventListener('pointerdown',e=>{
+  if(e.button!==0)return;
+  start={x:e.clientX,y:e.clientY};moved=false;lastAngle=pointerAngle(e);dragValue=read();
+  el.setPointerCapture(e.pointerId);
+ });
+ el.addEventListener('pointermove',e=>{
+  if(!start)return;
+  if(Math.hypot(e.clientX-start.x,e.clientY-start.y)>5)moved=true;
+  const angle=pointerAngle(e);
+  if(angle===null){lastAngle=null;return}
+  if(lastAngle!==null&&moved){
+   // Use incremental signed rotation instead of absolute angles: crossing
+   // the untracked bottom gap cannot teleport MIN to MAX or vice versa.
+   const delta=((angle-lastAngle+540)%360)-180;
+   dragValue=clamp(dragValue+delta*(max-min)/270);
+   apply(clamp(Math.round(dragValue)));
+  }
+  lastAngle=angle;
+ });
+ el.addEventListener('pointerup',e=>{
+  if(start&&!moved){
+   const bounds=el.getBoundingClientRect();
+   const direction=e.clientX-bounds.left<bounds.width/2?-1:1;
+   apply(clamp(read()+direction*step));
+  }
+  start=null;lastAngle=null;
+ });
+ el.addEventListener('pointercancel',()=>{start=null;lastAngle=null});
+ el.addEventListener('keydown',e=>{
+  const dir=e.key==='ArrowUp'||e.key==='ArrowRight'?1:e.key==='ArrowDown'||e.key==='ArrowLeft'?-1:0;
+  if(dir){e.preventDefault();apply(clamp(read()+dir*step))}
+ });
+ el.addEventListener('wheel',e=>{
+  e.preventDefault();apply(clamp(read()+(e.deltaY<0?step:-step)))
+ },{passive:false});
+}
+attachRotary('stationDial',0,options.length-1,()=>$('country').selectedIndex,n=>{$('country').selectedIndex=n;mode='manual';render()},1);attachRotary('volumeDial',0,100,()=>+$('volume').value,n=>volume(n),5);$('play').addEventListener('click',()=>{if(playing){pauseAudio('Playback paused.')}else void playCurrent()});$('rewind').addEventListener('click',()=>changeTrack(-1));$('skip').addEventListener('click',()=>changeTrack(1));render();window.parent.postMessage({type:'warroom-dev-radio-ready'},'https://mrramborex.github.io');function reportSize(){const el=document.querySelector('.radio-assembly');if(!el)return;window.parent.postMessage({type:'warroom-dev-radio-size',height:Math.ceil(el.getBoundingClientRect().height)+4},'https://mrramborex.github.io')}new ResizeObserver(reportSize).observe(document.querySelector('.radio-assembly'));window.addEventListener('load',reportSize);reportSize()})();</script><a href="./" style="display:block;text-align:center;padding:16px;color:#d6c69a">Return to War Room</a></body></html>
