@@ -3973,26 +3973,30 @@ function getCanonicalWikiAchievementIcon(name){
  const filename=PHASE18H_WIKI_FILENAME_EXCEPTIONS[key]||raw.replace(/ /g,'_')+'.png';
  return 'https://hoi4.paradoxwikis.com/Special:Redirect/file/'+encodeURIComponent(filename).replace(/%2F/gi,'/');
 }
-function getAchievementIcon(name){
- if(Object.prototype.hasOwnProperty.call(achievementIcons,name))return achievementIcons[name];
+function achievementArtworkCandidates(name,saved=''){
  const key=normAchievementName(name);
- const repaired=PHASE18I_MISSING_ARTWORK_REPAIRS[key];
- if(repaired)return repaired;
- const canonical=getCanonicalWikiAchievementIcon(name);
- return canonical||achievementArtworkOverrides[key]||getAchievementIconIndex()[key]||'';
+ if(!key)return [];
+ const local=window.HOI4LocalArtwork?.[key];
+ return [...new Set([local,achievementIcons[name],PHASE18I_MISSING_ARTWORK_REPAIRS[key],getCanonicalWikiAchievementIcon(name),achievementArtworkOverrides[key],getAchievementIconIndex()[key],saved].filter(u=>typeof u==='string'&&u.length))];
 }
+function getAchievementIcon(name){return achievementArtworkCandidates(name)[0]||''}
+function artworkAttr(v){return String(v||'').replace(/&/g,'&amp;').replace(/"/g,'&quot;').replace(/</g,'&lt;').replace(/>/g,'&gt;')}
 function achievementImageError(img){
- if(!img)return;
- // Phase 22B final artwork repair: historical Steam asset first, canonical wiki icon as fallback.
- // Retry only once to avoid an onerror loop if both image hosts are unavailable.
- if(!img.dataset.popeIconRetry&&img.currentSrc.includes('dbc3201398be6fac5783e3d97149448e54152bab.jpg')){
-  img.dataset.popeIconRetry='1';
-  img.src='https://hoi4.paradoxwikis.com/Special:Redirect/file/The_Pope__How_many_Divisions_does_he_have_.png';
-  return;
- }
+ const candidates=achievementArtworkCandidates(img.dataset.achievement,img.dataset.savedIcon);
+ const attempted=Number(img.dataset.artworkAttempt||0)+1;
+ img.dataset.artworkAttempt=String(attempted);
+ if(attempted<candidates.length){img.src=candidates[attempted];return}
  img.style.display='none';
  const fallback=img.nextElementSibling;
- if(fallback&&fallback.classList&&(fallback.classList.contains('ach-icon')||fallback.classList.contains('campaign-log-fallback')||fallback.classList.contains('campaign-history-fallback')))fallback.style.display='grid';
+ if(fallback&&fallback.matches('.ach-icon,.campaign-log-fallback,.campaign-history-fallback,.mission-ach-fallback'))fallback.style.display='grid';
+}
+function bindAchievementArtwork(img,name,saved=''){
+ img.dataset.achievement=name||'';img.dataset.savedIcon=saved;img.dataset.artworkAttempt='0';
+ img.onerror=()=>achievementImageError(img);
+ img.onload=()=>{img.style.display='block';const f=img.nextElementSibling;if(f&&f.matches('.mission-ach-fallback'))f.style.display='none'};
+ const src=achievementArtworkCandidates(name,saved)[0];
+ if(src){img.style.display='block';img.src=src;const f=img.nextElementSibling;if(f&&f.matches('.mission-ach-fallback'))f.style.display='none'}
+ else{img.removeAttribute('src');img.style.display='none';const f=img.nextElementSibling;if(f&&f.matches('.mission-ach-fallback'))f.style.display='grid'}
 }
 /* Phase 15A — Achievement Artwork Audit
    Canonical display path: achievementIcons -> normalized achievementIconIndex -> getAchievementIcon().
@@ -12665,7 +12669,7 @@ function saveCampaignLog(log){localStorage.setItem(CAMPAIGN_LOG_KEY,JSON.stringi
 function renderCampaignLog(){
  const el=document.getElementById('campaignLog');if(!el)return;
  const log=getCampaignLog();
- el.innerHTML=log.length?log.slice(0,6).map(x=>`<div class="campaign-log-item">${x.icon?'<img class="campaign-log-icon" src="'+x.icon+'" alt="" onerror="achievementImageError(this)"><div class="campaign-log-fallback" style="display:none">🏆</div>':'<div class="campaign-log-fallback">🏆</div>'}<div><div class="campaign-log-title">${x.country} — ${x.achievement}</div><div class="campaign-log-sub">${x.ideology} → ${x.path}</div></div></div>`).join(''):'<div class="campaign-log-empty">No campaigns locked in yet.</div>';
+ el.innerHTML=log.length?log.slice(0,6).map(x=>`<div class="campaign-log-item">${achievementArtworkCandidates(x.achievement,x.icon)[0]?'<img class="campaign-log-icon" data-achievement="'+artworkAttr(x.achievement)+'" data-saved-icon="'+artworkAttr(x.icon)+'" src="'+artworkAttr(achievementArtworkCandidates(x.achievement,x.icon)[0])+'" alt="" onerror="achievementImageError(this)"><div class="campaign-log-fallback" style="display:none">🏆</div>':'<div class="campaign-log-fallback">🏆</div>'}<div><div class="campaign-log-title">${x.country} — ${x.achievement}</div><div class="campaign-log-sub">${x.ideology} → ${x.path}</div></div></div>`).join(''):'<div class="campaign-log-empty">No campaigns locked in yet.</div>';
 }
 function removeCampaign(time){const log=getCampaignLog().filter(x=>x.time!==time);saveCampaignLog(log);renderCampaignLog();renderCampaignHistory()}
 function clearCampaignHistory(){if(!getCampaignLog().length)return;if(!confirm('Clear all Campaign History? Your achievement completion progress will NOT be deleted.'))return;localStorage.removeItem(CAMPAIGN_LOG_KEY);renderCampaignLog();renderCampaignHistory();const note=document.getElementById('dataNote');if(note)note.textContent='Campaign History cleared. Achievement completion progress was kept.'}
@@ -12678,7 +12682,7 @@ function renderCampaignHistory(){
  document.getElementById('historyActive').textContent=log.filter(x=>!x.outcome||x.outcome==='active').length;
  let records=log.map((x,i)=>({...x,_fileNo:log.length-i})).filter(x=>!search||[x.country,x.ideology,x.path,x.achievement,x.specialOrder||''].join(' ').toLowerCase().includes(search));
  if(sort==='oldest')records.sort((a,b)=>a.time-b.time);else if(sort==='country')records.sort((a,b)=>a.country.localeCompare(b.country)||b.time-a.time);else records.sort((a,b)=>b.time-a.time);
- grid.innerHTML=records.length?records.map(x=>`<article class="campaign-history-card" role="button" tabindex="0" onclick="openCampaignFile(${x.time})" onkeydown="if(event.target===event.currentTarget&&(event.key==='Enter'||event.key===' ')){event.preventDefault();openCampaignFile(${x.time})}">${x.icon?'<img class="campaign-history-icon" src="'+x.icon+'" alt="" onerror="achievementImageError(this)"><div class="campaign-history-fallback" style="display:none">★</div>':'<div class="campaign-history-fallback">★</div>'}<div class="campaign-history-assignment"><div class="campaign-file-no">#${String(x._fileNo).padStart(3,'0')}</div><h3>${x.country}</h3><div class="campaign-ideology">${x.ideology}</div><div class="campaign-path">${x.path}</div></div><div class="campaign-decoration"><span>ACHIEVEMENT OBJECTIVE</span><p>${x.achievement}</p>${done.has(x.achievement)?'<strong>✓ ACHIEVEMENT COMPLETED</strong>':''}${x.specialOrder?'<div class="campaign-special-tag '+(x.specialOrderMode==='hardcore'?'hardcore':'')+'"><b>'+(x.specialOrderMode==='hardcore'?'HARDCORE ORDER':'SPECIAL ORDER')+'</b> '+x.specialOrder+'</div>':''}</div><div class="campaign-history-date">${new Date(x.time).toLocaleDateString(undefined,{month:'short',day:'numeric',year:'numeric'})}</div><div class="outcome"><button class="${x.outcome==='victory'?'active':''}" onclick="event.stopPropagation();setCampaignOutcome(${x.time},'victory')">Completed</button><button class="${(!x.outcome||x.outcome==='active')?'active in-progress':''}" onclick="event.stopPropagation();setCampaignOutcome(${x.time},'active')">In Progress</button><button class="abandoned ${x.outcome==='abandoned'?'active':''}" onclick="event.stopPropagation();setCampaignOutcome(${x.time},'abandoned')">Abandoned</button><button class="campaign-delete" title="Remove operation" aria-label="Remove operation" onclick="event.stopPropagation();if(confirm('Remove this campaign from your history?'))removeCampaign(${x.time})">•••</button></div></article>`).join(''):'<div class="campaign-history-empty"><b>NO OPERATION FILES MATCH</b><br>'+(log.length?'Adjust the campaign search to show more filed operations.':'Generate a campaign and press START CAMPAIGN to file your first operation.')+'</div>';
+ grid.innerHTML=records.length?records.map(x=>`<article class="campaign-history-card" role="button" tabindex="0" onclick="openCampaignFile(${x.time})" onkeydown="if(event.target===event.currentTarget&&(event.key==='Enter'||event.key===' ')){event.preventDefault();openCampaignFile(${x.time})}">${achievementArtworkCandidates(x.achievement,x.icon)[0]?'<img class="campaign-history-icon" data-achievement="'+artworkAttr(x.achievement)+'" data-saved-icon="'+artworkAttr(x.icon)+'" src="'+artworkAttr(achievementArtworkCandidates(x.achievement,x.icon)[0])+'" alt="" onerror="achievementImageError(this)"><div class="campaign-history-fallback" style="display:none">★</div>':'<div class="campaign-history-fallback">★</div>'}<div class="campaign-history-assignment"><div class="campaign-file-no">#${String(x._fileNo).padStart(3,'0')}</div><h3>${x.country}</h3><div class="campaign-ideology">${x.ideology}</div><div class="campaign-path">${x.path}</div></div><div class="campaign-decoration"><span>ACHIEVEMENT OBJECTIVE</span><p>${x.achievement}</p>${done.has(x.achievement)?'<strong>✓ ACHIEVEMENT COMPLETED</strong>':''}${x.specialOrder?'<div class="campaign-special-tag '+(x.specialOrderMode==='hardcore'?'hardcore':'')+'"><b>'+(x.specialOrderMode==='hardcore'?'HARDCORE ORDER':'SPECIAL ORDER')+'</b> '+x.specialOrder+'</div>':''}</div><div class="campaign-history-date">${new Date(x.time).toLocaleDateString(undefined,{month:'short',day:'numeric',year:'numeric'})}</div><div class="outcome"><button class="${x.outcome==='victory'?'active':''}" onclick="event.stopPropagation();setCampaignOutcome(${x.time},'victory')">Completed</button><button class="${(!x.outcome||x.outcome==='active')?'active in-progress':''}" onclick="event.stopPropagation();setCampaignOutcome(${x.time},'active')">In Progress</button><button class="abandoned ${x.outcome==='abandoned'?'active':''}" onclick="event.stopPropagation();setCampaignOutcome(${x.time},'abandoned')">Abandoned</button><button class="campaign-delete" title="Remove operation" aria-label="Remove operation" onclick="event.stopPropagation();if(confirm('Remove this campaign from your history?'))removeCampaign(${x.time})">•••</button></div></article>`).join(''):'<div class="campaign-history-empty"><b>NO OPERATION FILES MATCH</b><br>'+(log.length?'Adjust the campaign search to show more filed operations.':'Generate a campaign and press START CAMPAIGN to file your first operation.')+'</div>';
 }
 
 
@@ -12689,7 +12693,7 @@ function openCampaignFile(time){
  const req=rec?.objective||'Official requirement unavailable in the local achievement catalog.';document.getElementById('campaignFileObjective').textContent=req;document.getElementById('campaignFileHow').textContent='Campaign orders: '+req+' Use the assigned nation and political route shown in this file, then satisfy every condition in the achievement requirement.';
  const special=document.getElementById('campaignFileSpecial');if(x.specialOrder){special.hidden=false;document.getElementById('campaignFileSpecialName').textContent=x.specialOrder;document.getElementById('campaignFileSpecialObjective').textContent=x.specialOrderObjective||'';special.classList.toggle('hardcore',x.specialOrderMode==='hardcore');special.querySelector('span').textContent=x.specialOrderMode==='hardcore'?'HARDCORE ORDER • HIGH RISK':'SPECIAL ORDER • SECONDARY MISSION'}else{special.hidden=true}
  document.getElementById('campaignFileDate').textContent='FILED '+new Date(x.time).toLocaleDateString(undefined,{month:'long',day:'numeric',year:'numeric'});document.getElementById('campaignFileStatus').textContent=x.outcome==='victory'?'COMPLETED':x.outcome==='abandoned'?'ABANDONED':'IN PROGRESS';
- const art=document.getElementById('campaignFileArt'),src=getAchievementIcon(x.achievement)||x.icon||'';art.src=src;art.style.display=src?'block':'none';window.__campaignFileLastFocus=document.activeElement;m.classList.add('show');m.setAttribute('aria-hidden','false');document.body.classList.add('file-open');requestAnimationFrame(()=>m.querySelector('.campaign-file-close')?.focus())
+ const art=document.getElementById('campaignFileArt'),src=getAchievementIcon(x.achievement)||x.icon||'';bindAchievementArtwork(art,x.achievement,x.icon||'');window.__campaignFileLastFocus=document.activeElement;m.classList.add('show');m.setAttribute('aria-hidden','false');document.body.classList.add('file-open');requestAnimationFrame(()=>m.querySelector('.campaign-file-close')?.focus())
 }
 function closeCampaignFile(){const m=document.getElementById('campaignFileModal');if(!m)return;m.classList.remove('show');m.setAttribute('aria-hidden','true');document.body.classList.remove('file-open');const prior=window.__campaignFileLastFocus;if(prior&&prior.isConnected&&prior.focus)prior.focus();window.__campaignFileLastFocus=null}
 document.addEventListener('keydown',e=>{if(e.key==='Escape')closeCampaignFile()});
@@ -12810,9 +12814,9 @@ function renderAchievements(){
  const completed=all.filter(a=>done.has(a.name)).length;
  document.getElementById('mappedCount').textContent=all.length;
  document.getElementById('completedCount').textContent=completed;
- document.getElementById('completionPct').textContent=(all.length?Math.round(completed/all.length*100):0)+'%';updateSteamHomeSummary();
+ document.getElementById('completionPct').textContent=(all.length?Math.round(completed/all.length*100):0)+'%';if(typeof updateSteamHomeSummary==='function')updateSteamHomeSummary();
  document.getElementById('visibleCount').textContent=filtered.length;
- document.getElementById('achievementGrid').innerHTML=filtered.length?filtered.map(a=>`<article class="ach ${done.has(a.name)?'is-completed':''}">${getAchievementIcon(a.name)?'<img class="ach-icon" src="'+getAchievementIcon(a.name)+'" alt="'+a.name+' Steam achievement icon" loading="lazy" onerror="achievementImageError(this)"><div class="ach-icon" style="display:none;place-items:center;background:#25281e;font-size:28px">🏆</div>':'<div class="ach-icon" style="display:grid;place-items:center;background:#25281e;font-size:28px">🏆</div>'}<div class="ach-body"><h3>${a.name}</h3><p>🎯 ${a.objective}</p><span class="tag">🌍 ${a.country}</span><span class="tag">🏛️ ${a.ideology==='any'?'Any ideology':names[a.ideology]}</span>${a.paths?'<span class="tag">🌳 '+a.paths.join(' / ')+'</span>':''}${warRoomArchiveIntelligenceHTML(a.name)}<div style="margin-top:10px"><button class="ach-complete ${done.has(a.name)?'done':''}" type="button" onclick='toggleAchievement(${JSON.stringify(a.name)})'>${done.has(a.name)?'Completed':'Mark completed'}</button></div></div></article>`).join(''):'<div class="empty">No mapped achievements match those filters.</div>';
+ document.getElementById('achievementGrid').innerHTML=filtered.length?filtered.map(a=>`<article class="ach ${done.has(a.name)?'is-completed':''}">${getAchievementIcon(a.name)?'<img class="ach-icon" data-achievement="'+artworkAttr(a.name)+'" src="'+artworkAttr(getAchievementIcon(a.name))+'" alt="'+artworkAttr(a.name)+' achievement icon" loading="lazy" onerror="achievementImageError(this)"><div class="ach-icon" style="display:none;place-items:center;background:#25281e;font-size:28px">🏆</div>':'<div class="ach-icon" style="display:grid;place-items:center;background:#25281e;font-size:28px">🏆</div>'}<div class="ach-body"><h3>${a.name}</h3><p>🎯 ${a.objective}</p><span class="tag">🌍 ${a.country}</span><span class="tag">🏛️ ${a.ideology==='any'?'Any ideology':names[a.ideology]}</span>${a.paths?'<span class="tag">🌳 '+a.paths.join(' / ')+'</span>':''}${warRoomArchiveIntelligenceHTML(a.name)}<div style="margin-top:10px"><button class="ach-complete ${done.has(a.name)?'done':''}" type="button" onclick='toggleAchievement(${JSON.stringify(a.name)})'>${done.has(a.name)?'Completed':'Mark completed'}</button></div></div></article>`).join(''):'<div class="empty">No mapped achievements match those filters.</div>';
 }
 function initAchievementCenter(){document.getElementById('steamTotal').textContent=STEAM_ACHIEVEMENT_TARGET;
  const sel=document.getElementById('achCountry');const filterCountries=[...new Set([...Object.keys(countries),...achievementCountries])].sort((a,b)=>a.localeCompare(b));filterCountries.forEach(c=>{let o=document.createElement('option');o.value=c;o.textContent=c;sel.appendChild(o)});
@@ -13491,7 +13495,7 @@ function showMission(path){
    const status=a._wasCompleted?'Completed':'Unfinished';
    const match=a._scope==='route'?'Route Matched':a._scope==='country'?'Country Matched':a._scope==='generic'?'General Achievement':'Special Directive';
    document.getElementById('missionBadges').innerHTML='<span class="mission-badge '+(a._wasCompleted?'done':'open')+'">'+status+'</span><span class="mission-badge '+a._scope+'">'+match+'</span>';
-   const mi=document.getElementById('missionAchIcon'),mf=document.getElementById('missionAchFallback'); if(getAchievementIcon(a.name)){mi.onerror=()=>{mi.style.display='none';mf.style.display='block'};mi.onload=()=>{mi.style.display='block';mf.style.display='none'};mi.src=getAchievementIcon(a.name);mi.alt=a.name+' Steam achievement icon';mi.style.display='block';mf.style.display='none'}else{mi.removeAttribute('src');mi.style.display='none';mf.style.display='block'}
+   const mi=document.getElementById('missionAchIcon');mi.alt=a.name+' achievement icon';bindAchievementArtwork(mi,a.name);
    document.getElementById('missionNote').textContent=a._scope==='conquest'?'No compatible unfinished achievement remains for this country. High Command has issued a world conquest directive.':a._scope==='generic'?'No country-specific achievement is available; an unfinished general achievement has been assigned.':(a._scope==='route'?'Unfinished achievement matched to this political route.':'Unfinished achievement matched to this country and ideology.');
    updateMissionAchievement(a);
  }else{
@@ -13866,7 +13870,7 @@ async function syncSteamAchievements(){
  }finally{clearTimeout(timeout);steamSyncInFlight=false;steamSyncButton.disabled=false;steamSyncButton.textContent='SYNC STEAM'}
 }
 if(steamSyncButton){steamSyncButton.addEventListener('click',syncSteamAchievements);document.getElementById('steamProfileInput').addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault();syncSteamAchievements()}})}
-const steamViewAchievements=document.getElementById('steamViewAchievements');if(steamViewAchievements)steamViewAchievements.addEventListener('click',()=>document.getElementById('navAchievements').click());updateSteamHomeSummary();
+const steamViewAchievements=document.getElementById('steamViewAchievements');if(steamViewAchievements)steamViewAchievements.addEventListener('click',()=>document.getElementById('navAchievements').click());renderAchievements();
 function warRoomPhase18FSteamAudit(){
  const checks={
   catalog293:flatAchievements().length===STEAM_ACHIEVEMENT_TARGET&&STEAM_ACHIEVEMENT_TARGET===298,
