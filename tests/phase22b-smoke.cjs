@@ -6,6 +6,8 @@ const path = require('node:path');
   const browser = await chromium.launch({ headless: true });
   const page = await browser.newPage({ viewport: { width: 1366, height: 900 } });
   const failures = [];
+  // Phase 22 Romania update: 293 original + 5 new achievements.
+  const expectedCatalogCount = 298;
   const screenshotDir = path.join(process.cwd(), 'phase22b-artifacts');
   fs.mkdirSync(screenshotDir, { recursive: true });
   try {
@@ -49,7 +51,7 @@ const path = require('node:path');
       const resetCount = await page.locator('#achievementGrid .ach').count();
       console.log('difficulty-filter', JSON.stringify({ hardMatches, easyMatches, unrated, resetCount }));
       if (hardMatches !== 1 || easyMatches !== 0 || unrated.count !== 0 ||
-          unrated.chips !== 0 || unrated.visible !== '0' || resetCount !== 293) failures.push('difficulty-filter-behavior');
+          unrated.chips !== 0 || unrated.visible !== '0' || resetCount !== expectedCatalogCount) failures.push('difficulty-filter-behavior');
     }
     // A completed achievement must retain the exact same difficulty badge colors
     // as its uncompleted counterpart. Historically whole-card opacity/filter
@@ -99,7 +101,7 @@ const path = require('node:path');
     console.log('pope-icon', JSON.stringify(popeIcon));
     if (!popeIcon.loaded) failures.push('pope-achievement-icon');
     await page.locator('#achSearch').fill('');
-    if (desktopArchive.visibleIntelligenceChips !== 293 || desktopArchive.editorialLabels !== 293 || desktopArchive.catalogCount !== '293')
+    if (desktopArchive.visibleIntelligenceChips !== expectedCatalogCount || desktopArchive.editorialLabels !== expectedCatalogCount || desktopArchive.catalogCount !== String(expectedCatalogCount))
       failures.push('desktop-archive-cards');
     const mobile = await browser.newPage({ viewport: { width: 390, height: 844 }, isMobile: true, hasTouch: true });
     await mobile.goto('http://127.0.0.1:8765/', { waitUntil: 'domcontentloaded', timeout: 30000 });
@@ -123,7 +125,7 @@ const path = require('node:path');
     await mobile.locator('#achSearch').fill('True Blitzkrieg');
     await mobile.locator('#achievementGrid .ach-intel').first().waitFor({ state: 'visible' });
     await mobile.screenshot({ path: path.join(screenshotDir, 'phase22b-mobile-archive.png'), fullPage: true });
-    if (!mobileStatus.archivePresent || mobileStatus.visibleIntelligenceChips !== 293 || mobileStatus.overflow || mobileStatus.archiveOverflow) failures.push('mobile-layout');
+    if (!mobileStatus.archivePresent || mobileStatus.visibleIntelligenceChips !== expectedCatalogCount || mobileStatus.overflow || mobileStatus.archiveOverflow) failures.push('mobile-layout');
     await mobile.close();
     if (failures.length) throw new Error('Failed checks: ' + failures.join(', '));
     console.log('Phase 22B smoke tests passed.');
