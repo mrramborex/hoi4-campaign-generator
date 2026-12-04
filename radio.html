@@ -398,7 +398,7 @@ function tuneCampaign(){
  return true;
 }
 window.addEventListener('message',event=>{
- if(event.origin!=='https://mrramborex.github.io'||event.source!==window.parent||event.data?.type!=='warroom-dev-campaign-country')return;
+ if(event.origin!==location.origin||event.source!==window.parent||event.data?.type!=='warroom-tobs-campaign-country')return;
  campaignCountry=typeof event.data.country==='string'&&stationByCountry.has(event.data.country)?event.data.country:null;
  tuneCampaign();render();
 });
@@ -448,4 +448,4 @@ $('power').addEventListener('click',()=>{power=!power;if(!power){rememberBroadca
   e.preventDefault();apply(clamp(read()+(e.deltaY<0?step:-step)))
  },{passive:false});
 }
-attachRotary('stationDial',0,options.length-1,()=>$('country').selectedIndex,n=>{$('country').selectedIndex=n;mode='manual';render()},1);attachRotary('volumeDial',0,100,()=>+$('volume').value,n=>volume(n),5);$('play').addEventListener('click',()=>{if(playing){pauseAudio('Playback paused.')}else void playCurrent()});$('rewind').addEventListener('click',()=>changeTrack(-1));$('skip').addEventListener('click',()=>changeTrack(1));render();window.parent.postMessage({type:'warroom-dev-radio-ready'},'https://mrramborex.github.io');function reportSize(){const el=document.querySelector('.radio-assembly');if(!el)return;window.parent.postMessage({type:'warroom-dev-radio-size',height:Math.ceil(el.getBoundingClientRect().height)+4},'https://mrramborex.github.io')}new ResizeObserver(reportSize).observe(document.querySelector('.radio-assembly'));window.addEventListener('load',reportSize);reportSize()})();</script><a href="./" style="display:block;text-align:center;padding:16px;color:#d6c69a">Return to War Room</a></body></html>
+attachRotary('stationDial',0,options.length-1,()=>$('country').selectedIndex,n=>{$('country').selectedIndex=n;mode='manual';render()},1);attachRotary('volumeDial',0,100,()=>+$('volume').value,n=>volume(n),5);$('play').addEventListener('click',()=>{if(playing){pauseAudio('Playback paused.')}else void playCurrent()});$('rewind').addEventListener('click',()=>changeTrack(-1));$('skip').addEventListener('click',()=>changeTrack(1));render();window.parent.postMessage({type:'warroom-tobs-radio-ready'},location.origin);function reportSize(){const el=document.querySelector('.radio-assembly');if(!el)return;window.parent.postMessage({type:'warroom-tobs-radio-size',height:Math.ceil(el.getBoundingClientRect().height)+4},location.origin)}new ResizeObserver(reportSize).observe(document.querySelector('.radio-assembly'));window.addEventListener('load',reportSize);reportSize()})();</script><a id="tobsReturn" href="./" style="display:block;text-align:center;padding:16px;color:#d6c69a">Return to War Room</a><script>if(window.parent!==window)document.getElementById("tobsReturn").hidden=true;</script><style>#tobsReturn[hidden]{display:none!important}</style></body></html>

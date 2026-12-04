@@ -3244,10 +3244,10 @@ body.privacy-modal-open{overflow:hidden}
  .support-poster-dialog .support-close{top:-10px!important;right:-10px!important}
 }
 
-/* Post-V1.0 simplification — five-command header, no Standing/Special Orders */
+/* Post-V1.0 simplification — four-command header, no Standing/Special Orders */
 header.war-header .topnav{
  display:grid!important;
- grid-template-columns:repeat(5,minmax(0,1fr))!important;
+ grid-template-columns:repeat(4,minmax(0,1fr))!important;
  width:100%!important;
  gap:0!important;
  padding-left:0!important;
@@ -3258,14 +3258,14 @@ header.war-header .topnav .navbtn{width:100%!important;min-width:0!important;mar
  .war-header{grid-template-columns:minmax(430px,1fr) minmax(730px,900px)!important}
 }
 @media(min-width:821px) and (max-width:1280px){
- header.war-header .topnav{grid-template-columns:repeat(5,minmax(0,1fr))!important}
+ header.war-header .topnav{grid-template-columns:repeat(4,minmax(0,1fr))!important}
 }
 @media(max-width:820px){
- header.war-header .topnav{grid-template-columns:repeat(5,minmax(0,1fr))!important;overflow-x:hidden!important}
+ header.war-header .topnav{grid-template-columns:repeat(4,minmax(0,1fr))!important;overflow-x:hidden!important}
 }
 @media(max-width:520px){
  header.war-header .topnav{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:4px!important}
- header.war-header .topnav .navbtn:last-child{grid-column:1 / -1!important}
+
  header.war-header .topnav .navbtn,
  header.war-header .topnav .navbtn.active{height:54px!important;min-height:54px!important}
 }
@@ -3300,7 +3300,7 @@ header.war-header .topnav .navbtn{width:100%!important;min-width:0!important;mar
 <header class="war-header phase17b-benchmark">
 <div class="war-brand war-brand-unified" aria-label="Hearts of Iron IV War Room"><div class="war-brand-mark"><b>HEARTS OF IRON IV</b><strong>WAR ROOM</strong><small>CAMPAIGN OPERATIONS CENTER</small></div></div>
 <div class="war-title-wrap war-title-spacer" aria-hidden="true"></div>
-<div class="topnav" aria-label="War Room sections"><button class="navbtn active" id="navGenerator"><span class="navlabel"><b>Operations</b><small>Campaign Generator</small></span></button><button class="navbtn" id="navAchievements"><span class="navlabel"><b>Achievement Archive</b><small>Service Records</small></span></button><button class="navbtn" id="navCampaigns"><span class="navlabel"><b>Campaign Records</b><small>Filed Operations</small></span></button><button class="navbtn" id="navRadio" type="button" onclick="location.href='radio.html'"><span class="navlabel"><b>War Room Radio</b><small>TOBS Broadcasts</small></span></button><button class="navbtn support-navbtn" id="navSupport" type="button"><span class="navlabel"><b>Support the War Room</b><small>Back the Project</small></span></button></div>
+<div class="topnav" aria-label="War Room sections"><button class="navbtn active" id="navGenerator"><span class="navlabel"><b>Operations</b><small>Campaign Generator</small></span></button><button class="navbtn" id="navAchievements"><span class="navlabel"><b>Achievement Archive</b><small>Service Records</small></span></button><button class="navbtn" id="navCampaigns"><span class="navlabel"><b>Campaign Records</b><small>Filed Operations</small></span></button><button class="navbtn support-navbtn" id="navSupport" type="button"><span class="navlabel"><b>Support the War Room</b><small>Back the Project</small></span></button></div>
 </header>
 <!-- Post-V1.0 product decision: Standing Orders page removed; Special Orders remain optional generator modifiers. -->
 <!-- Phase 13G — text and terminology consistency audit -->
@@ -13646,7 +13646,7 @@ function spin(){let a=items();if(spinning||!a.length)return;if(stage.value==='co
 function showSection(which){document.getElementById('generator').style.display=which==='generator'?'grid':'none';document.getElementById('achievementCenter').style.display=which==='achievements'?'block':'none';document.getElementById('campaignHistory').style.display=which==='campaigns'?'block':'none';const navMap={generator:'navGenerator',achievements:'navAchievements',campaigns:'navCampaigns'};Object.entries(navMap).forEach(([section,id])=>{const btn=document.getElementById(id),active=section===which;if(btn){btn.classList.toggle('active',active);btn.setAttribute('aria-current',active?'page':'false')}});window.scrollTo({top:0,behavior:'auto'})}
 function warRoomPhase18KResponsiveAudit(){
  const viewport=document.querySelector('meta[name="viewport"]'),nav=document.querySelector('.topnav'),wheel=document.getElementById('wheel');
- const checks={viewportConfigured:!!viewport&&/width=device-width/.test(viewport.content),horizontalContainment:getComputedStyle(document.documentElement).overflowX==='hidden'||getComputedStyle(document.body).overflowX==='hidden',responsiveWheel:!!wheel&&getComputedStyle(wheel).maxWidth==='100%',fiveNavButtons:!!nav&&nav.querySelectorAll('.navbtn').length===5,supportDynamicViewport:/100dvh/.test([...document.styleSheets].map(s=>{try{return [...s.cssRules].map(r=>r.cssText).join(' ')}catch(e){return ''}}).join(' ')),touchTargets:['navGenerator','navAchievements','navCampaigns','navSupport'].every(id=>!!document.getElementById(id))};
+ const checks={viewportConfigured:!!viewport&&/width=device-width/.test(viewport.content),horizontalContainment:getComputedStyle(document.documentElement).overflowX==='hidden'||getComputedStyle(document.body).overflowX==='hidden',responsiveWheel:!!wheel&&getComputedStyle(wheel).maxWidth==='100%',fourNavButtons:!!nav&&nav.querySelectorAll('.navbtn').length===4,supportDynamicViewport:/100dvh/.test([...document.styleSheets].map(s=>{try{return [...s.cssRules].map(r=>r.cssText).join(' ')}catch(e){return ''}}).join(' ')),touchTargets:['navGenerator','navAchievements','navCampaigns','navSupport'].every(id=>!!document.getElementById(id))};
  const failures=Object.entries(checks).filter(([,ok])=>!ok).map(([name])=>name);return {phase:'18K',width:innerWidth,height:innerHeight,checks,failures,passed:failures.length===0};
 }
 window.HOI4WarRoomPhase18KResponsiveAudit=warRoomPhase18KResponsiveAudit;
@@ -13659,7 +13659,7 @@ window.HOI4WarRoomPhase18JRenderingAudit=warRoomPhase18JRenderingAudit;
 function warRoomPhase18ICrossPageAudit(){
  const ids=['generator','achievementCenter','campaignHistory','navGenerator','navAchievements','navCampaigns','navSupport','supportOverlay','supportDialog'];
  const duplicateIds=[...document.querySelectorAll('[id]')].map(x=>x.id).filter((id,i,a)=>a.indexOf(id)!==i);
- const checks={allPrimarySurfacesPresent:ids.every(id=>!!document.getElementById(id)),noDuplicateIds:duplicateIds.length===0,fiveHeaderControls:document.querySelectorAll('.topnav .navbtn').length===5,supportModalSemantics:document.getElementById('supportDialog')?.getAttribute('role')==='dialog'&&document.getElementById('supportDialog')?.getAttribute('aria-modal')==='true',primaryNavButtons:['navGenerator','navAchievements','navCampaigns'].every(id=>document.getElementById(id)?.tagName==='BUTTON')};
+ const checks={allPrimarySurfacesPresent:ids.every(id=>!!document.getElementById(id)),noDuplicateIds:duplicateIds.length===0,fourHeaderControls:document.querySelectorAll('.topnav .navbtn').length===4,supportModalSemantics:document.getElementById('supportDialog')?.getAttribute('role')==='dialog'&&document.getElementById('supportDialog')?.getAttribute('aria-modal')==='true',primaryNavButtons:['navGenerator','navAchievements','navCampaigns'].every(id=>document.getElementById(id)?.tagName==='BUTTON')};
  const failures=Object.entries(checks).filter(([,ok])=>!ok).map(([name])=>name);return {phase:'18I',checks,duplicateIds,failures,passed:failures.length===0};
 }
 window.HOI4WarRoomPhase18ICrossPageAudit=warRoomPhase18ICrossPageAudit;
@@ -13990,7 +13990,7 @@ function warRoomPhase18LAccessibilityAudit(){
  const special=[...document.querySelectorAll('[data-special-mode]')];
  const checks={
   languageDeclared:document.documentElement.lang==='en',
-  navControlsSemantic:['navGenerator','navAchievements','navCampaigns','navRadio','navSupport'].every(id=>document.getElementById(id)?.tagName==='BUTTON'),
+  navControlsSemantic:['navGenerator','navAchievements','navCampaigns','navSupport'].every(id=>document.getElementById(id)?.tagName==='BUTTON'),
   visibleFocusRule:[...document.styleSheets].some(sheet=>{try{return [...sheet.cssRules].some(r=>String(r.cssText).includes(':focus-visible'))}catch(e){return false}}),
   campaignDialogLabelled:!!campaignDialog?.getAttribute('aria-labelledby')&&!!campaignDialog?.getAttribute('aria-describedby'),
   campaignDialogModal:campaignDialog?.getAttribute('aria-modal')==='true',
@@ -14108,4 +14108,5 @@ function warRoomPhase18NReleaseGate(){
 }
 window.HOI4WarRoomPhase18NReleaseGate=warRoomPhase18NReleaseGate;
 </script>
-</body></html>
+<style>#tobsRadioLaunch{position:fixed;right:20px;bottom:22px;z-index:2147483646;border:2px solid #c7a46c;border-radius:24px;background:#42291c;color:#ffdf9c;padding:13px 20px;font:700 13px system-ui;box-shadow:0 5px 18px #0009;cursor:pointer}#tobsRadioLaunch:focus-visible,#tobsRadioClose:focus-visible{outline:3px solid #ffdd92;outline-offset:3px}#tobsRadioWrap{position:fixed;right:18px;bottom:78px;width:min(800px,calc(100vw - 36px));height:min(645px,calc(100dvh - 105px));z-index:2147483646;background:#1a211b;border:3px solid #9d7b4e;border-radius:18px;box-shadow:0 16px 65px #000c;overflow:hidden}#tobsRadioWrap[hidden]{display:none}#tobsRadioFrame{display:block;width:100%;height:100%;border:0;background:#182019}#tobsRadioClose{position:absolute;top:7px;right:10px;z-index:2;background:#4d3020;color:#ffdfab;border:1px solid #e0b77c;border-radius:6px;padding:6px 12px;cursor:pointer;font:700 12px system-ui}@media(max-width:650px){#devBanner{font-size:10px;padding:6px 9px}#tobsRadioWrap{right:5px;bottom:58px;width:calc(100vw - 10px);height:min(660px,calc(100dvh - 96px))}#tobsRadioLaunch{right:9px;bottom:8px;padding:10px 14px}}
+#tobsRadioWrap{background:transparent!important;border:0!important;border-radius:0!important;box-shadow:none!important;overflow:visible!important;width:min(770px,calc(100vw - 24px))!important;height:min(560px,calc(100dvh - 90px));right:16px;bottom:76px}#tobsRadioFrame{background:transparent!important;overflow:hidden!important;border:0!important;border-radius:0!important}#tobsRadioClose{top:10px;right:10px;background:linear-gradient(#6c4026,#3d2318);border:1px solid #d3a46a;box-shadow:0 2px 5px #0008}@media(max-width:650px){#tobsRadioWrap{right:5px!important;bottom:54px!important;width:calc(100vw - 10px)!important;max-height:calc(100dvh - 75px)}}</style><button id="tobsRadioLaunch" type="button" aria-expanded="false" aria-controls="tobsRadioWrap">📻 TOBS RADIO</button><div id="tobsRadioWrap" hidden role="region" aria-label="TOBS vintage radio"><iframe id="tobsRadioFrame" title="TOBS vintage radio" loading="lazy" src="radio.html?embed=1"></iframe></div><script id="tobsRadioPreviewScript">(()=>{const launch=document.getElementById('tobsRadioLaunch'),wrap=document.getElementById('tobsRadioWrap');function syncCountry(){const frame=document.getElementById('tobsRadioFrame');if(!frame?.contentWindow)return;frame.contentWindow.postMessage({type:'warroom-tobs-campaign-country',country:typeof selected==='string'&&selected?selected:null},location.origin)}window.addEventListener('warroom-tobs-campaign-changed',syncCountry);let lastCountry;setInterval(()=>{const country=typeof selected==='string'?selected:null;if(country!==lastCountry){lastCountry=country;syncCountry()}},500);function setOpen(open){wrap.hidden=!open;launch.setAttribute('aria-expanded',String(open));launch.textContent=open?'📻 TOBS OPEN':'📻 TOBS RADIO';if(open)syncCountry();if(!open)launch.focus()}launch.addEventListener('click',()=>setOpen(wrap.hidden));document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!wrap.hidden)setOpen(false)});window.addEventListener('message',e=>{if(e.origin!==location.origin||e.source!==document.getElementById('tobsRadioFrame').contentWindow||!['warroom-tobs-radio-size','warroom-tobs-radio-ready'].includes(e.data?.type))return;if(e.data.type==='warroom-tobs-radio-ready'){syncCountry();return}const height=Math.max(260,Math.min(850,Number(e.data.height)||560));wrap.style.height=Math.min(height,window.innerHeight-90)+'px'})})();</script></body></html>
