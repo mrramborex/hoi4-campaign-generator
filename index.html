@@ -3295,6 +3295,97 @@ header.war-header .topnav .navbtn{width:100%!important;min-width:0!important;mar
 .ach-intel-pill.difficulty-very-hard{background:#b74762;border:2px solid #e47589;color:#fff5ea;font-weight:800}
 .ach-intel-pill.topic{background:#e8dcb9;border-color:#a18e68;font-weight:600}
 @media(max-width:620px){.ach-intel{gap:5px}.ach-intel-pill{font-size:11px;line-height:1.4}}
+/* Phase 24B — static headquarters atmosphere.
+   No document-sized pseudo-elements, fixed backgrounds, animation or new assets.
+   Scope to the Operations view; older browsers retain the existing background. */
+@supports selector(body:has(#navGenerator.active)){
+ body:has(#navGenerator.active){
+  background:
+   linear-gradient(90deg,#070b08 0%,transparent 14% 86%,#070b08 100%),
+   radial-gradient(ellipse 850px 620px at 50% 0%,rgba(190,153,78,.11),transparent 82%),
+   repeating-linear-gradient(0deg,transparent 0 39px,rgba(188,174,126,.045) 39px 40px),
+   repeating-linear-gradient(90deg,transparent 0 39px,rgba(188,174,126,.045) 39px 40px),
+   repeating-linear-gradient(0deg,transparent 0 199px,rgba(188,174,126,.07) 199px 200px),
+   repeating-linear-gradient(90deg,transparent 0 199px,rgba(188,174,126,.07) 199px 200px),
+   linear-gradient(180deg,#293227 0,#141c15 420px,#080d09 1050px,#050705 100%)!important;
+  background-attachment:scroll!important;
+ }
+}
+#generator .generator-console-head{
+ background-image:
+  repeating-linear-gradient(0deg,rgba(94,67,29,.045) 0 1px,transparent 1px 5px),
+  radial-gradient(ellipse at 18% 10%,rgba(255,244,199,.27),transparent 65%),
+  linear-gradient(105deg,#d8be83,#c9a86b)!important;
+}
+#generator .command-panel{
+ border-color:#77704e!important;
+}
+#generator .wheel-instrument{
+ background-image:
+  radial-gradient(ellipse at 50% 38%,rgba(146,156,108,.10),transparent 74%),
+  repeating-linear-gradient(0deg,transparent 0 31px,rgba(169,156,104,.05) 31px 32px),
+  repeating-linear-gradient(90deg,transparent 0 31px,rgba(169,156,104,.05) 31px 32px),
+  linear-gradient(145deg,#20291e,#111810)!important;
+}
+@media(max-width:620px){
+ @supports selector(body:has(#navGenerator.active)){
+  body:has(#navGenerator.active){
+   background:radial-gradient(ellipse 480px 500px at 50% 0%,#343a28,transparent 95%),linear-gradient(#172017,#080d09 850px)!important;
+   background-attachment:scroll!important;
+  }
+ }
+}
+@media(forced-colors:active){
+ #generator .generator-console-head,#generator .wheel-instrument{background-image:none!important}
+}
+
+/* Phase 24C — opt-in headquarters sound controls */
+/* Phase 24C.1 — footer placement and mobile clearance */
+#wrAmbiance{width:min(760px,calc(100% - 32px));margin:24px auto 12px;box-sizing:border-box;position:relative}
+#wrAmbiance[hidden]{display:none!important}
+@media(max-width:650px){#wrAmbiance{margin-bottom:72px;width:calc(100% - 24px)}}
+
+#wrAmbiance{grid-column:1/-1;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px 16px;padding:10px 14px;border:1px solid #736549;background:#1b241a;color:#e8dfc4;font:12px/1.4 var(--document);min-width:0}
+#wrAmbiance strong{font:700 12px var(--display);letter-spacing:.8px}
+#wrAmbiance .amb-controls{display:flex;align-items:center;flex-wrap:wrap;gap:8px}
+#wrAmbiance button{min-height:44px;padding:6px 12px;background:#20231d;border:1px solid #80775f;color:#fff1ce;border-radius:3px;cursor:pointer}
+#wrAmbiance button[aria-pressed=true]{background:#53653b;border-color:#a6bd78;box-shadow:inset 0 0 8px #a4c77530}
+#wrAmbiance input{width:90px;accent-color:#b69b58}
+#wrAmbiance label{color:#e8dfc4}
+#wrAmbianceStatus{color:#c6bfa6;flex-basis:100%;font-size:11px}
+@media(max-width:620px){#wrAmbiance{padding:10px;gap:6px}#wrAmbiance .amb-controls{width:100%}}
+
+/* Phase 24D — final mobile layout authority; desktop unchanged. */
+@media(max-width:820px){
+ header.war-header.phase17b-benchmark{display:flex!important;flex-direction:column!important;align-items:stretch!important;gap:6px!important;height:auto!important;min-height:0!important;padding:10px 10px 8px!important}
+ header.war-header.phase17b-benchmark .war-brand-unified{width:100%!important;height:auto!important;min-height:0!important;padding:8px 0!important;justify-content:center!important}
+ header.war-header.phase17b-benchmark .topnav{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;grid-auto-flow:row!important;width:100%!important;max-width:none!important;height:auto!important;min-height:0!important;gap:5px!important;margin:0!important;padding:0!important;overflow:visible!important;border:0!important}
+ header.war-header.phase17b-benchmark .topnav .navbtn:nth-child(n){grid-column:auto!important;grid-row:auto!important;width:100%!important;min-width:0!important;min-height:48px!important;height:48px!important;margin:0!important;padding:6px!important;border:1px solid #655b42!important;border-radius:4px!important;transform:none!important}
+ header.war-header.phase17b-benchmark .topnav .navlabel{padding:0!important;width:100%!important}
+ header.war-header.phase17b-benchmark .topnav .navlabel b{font-size:clamp(10px,2.8vw,13px)!important;line-height:1.25!important;letter-spacing:.2px!important}
+ #generator{grid-template-columns:minmax(0,1fr)!important;grid-auto-flow:row!important;gap:14px!important;padding:14px 10px 24px!important}
+ #generator>.steam-sync-home,#generator>.generator-console,#generator>.command-panel{order:0!important;grid-column:1!important;grid-row:auto!important;min-width:0!important;width:100%!important}
+ #generator>.command-panel{position:relative!important;top:auto!important}
+ #generator .generator-console-head h2{font-size:clamp(20px,5.2vw,29px)!important}
+ #generator .selector-command .spin{min-height:48px!important;font-size:12px!important;line-height:1.25!important}
+ #generator .command-panel .v2-mode-button{min-height:44px!important;font-size:11px!important}
+ #generator .command-panel .command-field select,#generator .steam-sync-form input{font-size:16px!important}
+ #generator .command-panel .legend{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:5px 8px}
+ #generator .command-panel .legend>b{grid-column:1/-1}
+ #generator .command-panel .legend p{margin:0!important;font-size:12px!important}
+ #generator .command-panel .command-footnote{font-size:12px!important;line-height:1.5!important}
+ #generator .steam-sync-home .steam-sync-summary{grid-template-columns:repeat(3,minmax(0,1fr))!important}
+ #generator .steam-sync-home .steam-sync-summary>*{min-width:0!important}
+ #wrAmbiance .amb-controls{flex-wrap:wrap!important}
+ #wrAmbiance button{min-height:44px}
+ body #tobsRadioLaunch{bottom:max(9px,env(safe-area-inset-bottom))!important;right:max(9px,env(safe-area-inset-right))!important;min-height:44px!important}
+ #warRoomFooter{padding-bottom:64px!important}
+}
+@media(max-width:380px){
+ #generator .selector-command .spin{font-size:11px!important}
+ #generator .command-panel .legend{grid-template-columns:1fr!important}
+}
+@media(prefers-reduced-motion:reduce){#wrAmbiance button{transition:none!important}}
 </style>
 </head><body>
 <header class="war-header phase17b-benchmark">
@@ -14038,6 +14129,11 @@ function warRoomPhase18MPerformanceAudit(){
 window.HOI4WarRoomPhase18MPerformanceAudit=warRoomPhase18MPerformanceAudit;
 </script>
 
+<section id="wrAmbiance" aria-label="Headquarters ambiance">
+ <div><strong>HEADQUARTERS AMBIANCE</strong><div>Recreated WWII wireless headquarters · static, Morse & teleprinter</div></div>
+ <div class="amb-controls"><button id="wrAmbianceToggle" type="button" aria-label="Audio off — disable ambiance" aria-pressed="true">AUDIO OFF</button><label for="wrAmbianceVolume">Volume</label><input id="wrAmbianceVolume" type="range" min="0" max="100" value="50"><output id="wrAmbianceLevel" for="wrAmbianceVolume">50%</output></div>
+ <div id="wrAmbianceStatus" role="status">On · sound starts after your first click or tap.</div>
+</section>
 <footer class="war-room-footer" id="warRoomFooter">
  <strong>Created by MrRamboRex</strong>
  <span class="footer-separator" aria-hidden="true">•</span>
@@ -14121,4 +14217,111 @@ function warRoomPhase18NReleaseGate(){
 window.HOI4WarRoomPhase18NReleaseGate=warRoomPhase18NReleaseGate;
 </script>
 <style>#tobsRadioLaunch{position:fixed;right:20px;bottom:22px;z-index:2147483646;border:2px solid #c7a46c;border-radius:24px;background:#42291c;color:#ffdf9c;padding:13px 20px;font:700 13px system-ui;box-shadow:0 5px 18px #0009;cursor:pointer}#tobsRadioLaunch:focus-visible,#tobsRadioClose:focus-visible{outline:3px solid #ffdd92;outline-offset:3px}#tobsRadioWrap{position:fixed;right:18px;bottom:78px;width:min(800px,calc(100vw - 36px));height:min(645px,calc(100dvh - 105px));z-index:2147483646;background:#1a211b;border:3px solid #9d7b4e;border-radius:18px;box-shadow:0 16px 65px #000c;overflow:hidden}#tobsRadioWrap[hidden]{display:none}#tobsRadioFrame{display:block;width:100%;height:100%;border:0;background:#182019}#tobsRadioClose{position:absolute;top:7px;right:10px;z-index:2;background:#4d3020;color:#ffdfab;border:1px solid #e0b77c;border-radius:6px;padding:6px 12px;cursor:pointer;font:700 12px system-ui}@media(max-width:650px){#devBanner{font-size:10px;padding:6px 9px}#tobsRadioWrap{right:5px;bottom:58px;width:calc(100vw - 10px);height:min(660px,calc(100dvh - 96px))}#tobsRadioLaunch{right:9px;bottom:8px;padding:10px 14px}}
-#tobsRadioWrap{background:transparent!important;border:0!important;border-radius:0!important;box-shadow:none!important;overflow:visible!important;width:min(770px,calc(100vw - 24px))!important;height:min(560px,calc(100dvh - 90px));right:16px;bottom:76px}#tobsRadioFrame{background:transparent!important;overflow:hidden!important;border:0!important;border-radius:0!important}#tobsRadioClose{top:10px;right:10px;background:linear-gradient(#6c4026,#3d2318);border:1px solid #d3a46a;box-shadow:0 2px 5px #0008}@media(max-width:650px){#tobsRadioWrap{right:5px!important;bottom:54px!important;width:calc(100vw - 10px)!important;max-height:calc(100dvh - 75px)}}@media(min-width:651px){#tobsRadioWrap{transform:scale(.8);transform-origin:bottom right;max-height:calc((100dvh - 90px) / .8)}}</style><button id="tobsRadioLaunch" type="button" aria-expanded="false" aria-controls="tobsRadioWrap">📻 TOBS RADIO</button><div id="tobsRadioWrap" hidden role="region" aria-label="TOBS vintage radio"><iframe id="tobsRadioFrame" title="TOBS vintage radio" loading="lazy" src="radio.html?embed=1"></iframe></div><script id="tobsRadioPreviewScript">(()=>{const launch=document.getElementById('tobsRadioLaunch'),wrap=document.getElementById('tobsRadioWrap');function syncCountry(){const frame=document.getElementById('tobsRadioFrame');if(!frame?.contentWindow)return;frame.contentWindow.postMessage({type:'warroom-tobs-campaign-country',country:typeof selected==='string'&&selected?selected:null},location.origin)}window.addEventListener('warroom-tobs-campaign-changed',syncCountry);let lastCountry;setInterval(()=>{const country=typeof selected==='string'?selected:null;if(country!==lastCountry){lastCountry=country;syncCountry()}},500);function setOpen(open){wrap.hidden=!open;launch.setAttribute('aria-expanded',String(open));launch.textContent=open?'📻 TOBS OPEN':'📻 TOBS RADIO';if(open)syncCountry();if(!open)launch.focus()}launch.addEventListener('click',()=>setOpen(wrap.hidden));document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!wrap.hidden)setOpen(false)});window.addEventListener('message',e=>{if(e.origin!==location.origin||e.source!==document.getElementById('tobsRadioFrame').contentWindow||!['warroom-tobs-radio-size','warroom-tobs-radio-ready'].includes(e.data?.type))return;if(e.data.type==='warroom-tobs-radio-ready'){syncCountry();return}const height=Math.max(260,Math.min(850,Number(e.data.height)||560));wrap.style.height=Math.min(height,(window.innerHeight-90)/(window.matchMedia('(min-width:651px)').matches?.8:1))+'px'})})();</script></body></html>
+#tobsRadioWrap{background:transparent!important;border:0!important;border-radius:0!important;box-shadow:none!important;overflow:visible!important;width:min(770px,calc(100vw - 24px))!important;height:min(560px,calc(100dvh - 90px));right:16px;bottom:76px}#tobsRadioFrame{background:transparent!important;overflow:hidden!important;border:0!important;border-radius:0!important}#tobsRadioClose{top:10px;right:10px;background:linear-gradient(#6c4026,#3d2318);border:1px solid #d3a46a;box-shadow:0 2px 5px #0008}@media(max-width:650px){#tobsRadioWrap{right:5px!important;bottom:54px!important;width:calc(100vw - 10px)!important;max-height:calc(100dvh - 75px)}}@media(min-width:651px){#tobsRadioWrap{transform:scale(.8);transform-origin:bottom right;max-height:calc((100dvh - 90px) / .8)}}</style><button id="tobsRadioLaunch" type="button" aria-expanded="false" aria-controls="tobsRadioWrap">📻 TOBS RADIO</button><div id="tobsRadioWrap" hidden role="region" aria-label="TOBS vintage radio"><iframe id="tobsRadioFrame" title="TOBS vintage radio" loading="lazy" src="radio.html?embed=1"></iframe></div><script id="tobsRadioPreviewScript">(()=>{const launch=document.getElementById('tobsRadioLaunch'),wrap=document.getElementById('tobsRadioWrap');function syncCountry(){const frame=document.getElementById('tobsRadioFrame');if(!frame?.contentWindow)return;frame.contentWindow.postMessage({type:'warroom-tobs-campaign-country',country:typeof selected==='string'&&selected?selected:null},location.origin)}window.addEventListener('warroom-tobs-campaign-changed',syncCountry);let lastCountry;setInterval(()=>{const country=typeof selected==='string'?selected:null;if(country!==lastCountry){lastCountry=country;syncCountry()}},500);function setOpen(open){wrap.hidden=!open;launch.setAttribute('aria-expanded',String(open));launch.textContent=open?'📻 TOBS OPEN':'📻 TOBS RADIO';if(open)syncCountry();if(!open)launch.focus()}launch.addEventListener('click',()=>setOpen(wrap.hidden));document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!wrap.hidden)setOpen(false)});window.addEventListener('message',e=>{if(e.origin!==location.origin||e.source!==document.getElementById('tobsRadioFrame').contentWindow||!['warroom-tobs-radio-size','warroom-tobs-radio-ready'].includes(e.data?.type))return;if(e.data.type==='warroom-tobs-radio-ready'){syncCountry();return}const height=Math.max(260,Math.min(850,Number(e.data.height)||560));wrap.style.height=Math.min(height,(window.innerHeight-90)/(window.matchMedia('(min-width:651px)').matches?.8:1))+'px'})})();</script><script id="wrAmbianceScript">
+(()=>{'use strict';
+ const toggle=document.getElementById('wrAmbianceToggle'),volume=document.getElementById('wrAmbianceVolume'),level=document.getElementById('wrAmbianceLevel'),status=document.getElementById('wrAmbianceStatus'),nav=document.getElementById('navGenerator'),wrap=document.getElementById('tobsRadioWrap'),frame=document.getElementById('tobsRadioFrame');
+ if(!toggle||!volume||!level||!status||!nav||!wrap||!frame)return;
+ const key='wr.ambiance.volume.v2',origin=new URL(frame.src).origin;
+ let ctx=null,source=null,gain=null,active=false,generation=0,radioPower=false,radioSeen=false,enabled=true,unlocked=false,starting=false,unsupported=false;
+ // Phase 24E.1: rejected interview removed. Only individually reviewed,
+ // redistribution-cleared military communications may be added to this library.
+ const communications=[];
+ let voiceTimer=null,voiceAudio=null,voiceEnd=null,lastVoice=-1;
+ function stopVoice(){if(voiceTimer!==null){clearTimeout(voiceTimer);voiceTimer=null}if(voiceEnd!==null){clearTimeout(voiceEnd);voiceEnd=null}if(voiceAudio){const a=voiceAudio;voiceAudio=null;a.pause();a.removeAttribute('src');a.load()}}
+ function scheduleVoice(first=false){
+  if(!active||!enabled||!communications.length)return;
+  if(voiceTimer!==null)clearTimeout(voiceTimer);
+  voiceTimer=setTimeout(async()=>{voiceTimer=null;if(!active||!enabled||blocked())return;
+   const token=generation;if(voiceAudio){voiceAudio.pause();voiceAudio.removeAttribute('src');voiceAudio.load();voiceAudio=null}if(voiceEnd!==null){clearTimeout(voiceEnd);voiceEnd=null}if(Number(volume.value)>0){
+    const pool=communications.map((clip,i)=>({clip,i})).filter(x=>communications.length===1||x.i!==lastVoice);
+    const german=pool.filter(x=>x.clip.language==='de'),english=pool.filter(x=>x.clip.language==='en');
+    const group=german.length&&english.length?(Math.random()<.2?german:english):pool;
+    const chosen=group[Math.floor(Math.random()*group.length)];lastVoice=chosen.i;
+    const audio=new Audio();voiceAudio=audio;audio.preload='auto';audio.volume=Number(volume.value)/100*.24;
+    try{audio.src=chosen.clip.url;if(chosen.clip.local){await new Promise((resolve,reject)=>{const timer=setTimeout(()=>reject(Error('metadata timeout')),8000);audio.onloadedmetadata=()=>{clearTimeout(timer);resolve()};audio.onerror=()=>{clearTimeout(timer);reject(Error('audio unavailable'))};audio.load()});if(token!==generation||voiceAudio!==audio)return;audio.currentTime=Math.random()*Math.max(0,audio.duration-20)}await audio.play();if(token!==generation||voiceAudio!==audio){audio.pause();return}
+     voiceEnd=setTimeout(()=>{if(voiceAudio===audio){audio.pause();audio.removeAttribute('src');audio.load();voiceAudio=null}voiceEnd=null},Math.min(20000,Math.max(1000,chosen.clip.durationMs||12000)));
+    }catch{if(voiceAudio===audio){audio.pause();audio.removeAttribute('src');audio.load();voiceAudio=null}}
+   }
+   if(token===generation)scheduleVoice();
+  },first?5000:15000+Math.random()*20000);
+ }
+ const prefKey='wr.ambiance.enabled.v1';try{enabled=localStorage.getItem(prefKey)!=='off'}catch{}
+ try{const saved=localStorage.getItem(key);if(saved!==null&&Number.isFinite(+saved))volume.value=String(Math.max(0,Math.min(100,+saved)))}catch{}
+ function updateVolume(){level.textContent=volume.value+'%';if(gain&&ctx)gain.gain.setTargetAtTime(Number(volume.value)/100*.65,ctx.currentTime,.04)}
+ function paint(message){toggle.setAttribute('aria-pressed',String(enabled));toggle.setAttribute('aria-label',enabled?'Audio off — disable ambiance':'Audio on — enable ambiance');toggle.textContent=enabled?'AUDIO OFF':'AUDIO ON';status.textContent=message}
+ function stop(message='Paused · ambiance will resume when available.'){
+  generation++;active=false;starting=false;stopVoice();
+  if(gain&&ctx){gain.gain.cancelScheduledValues(ctx.currentTime);gain.gain.setValueAtTime(0,ctx.currentTime)}
+  if(source){try{source.stop();source.disconnect()}catch{}source=null}
+  if(ctx){const old=ctx;ctx=null;gain=null;void old.close().catch(()=>{})}
+  paint(message);
+ }
+ function blocked(){return !wrap.hidden||radioPower||!nav.classList.contains('active')||document.hidden}
+ async function start(){
+  if(!enabled||active||starting||blocked()||unsupported)return;
+  const AC=window.AudioContext||window.webkitAudioContext;
+  if(!AC){unsupported=true;paint('Ambient audio is not supported in this browser.');return}
+  const token=++generation;starting=true;paint('Starting ambient sound…');
+  try{
+   ctx=new AC();const current=ctx;
+   // Original sound design, not archival recordings. A continuous 120-second loop with randomized signal timing.
+   const rate=current.sampleRate,duration=120,buffer=current.createBuffer(1,rate*duration,rate),samples=buffer.getChannelData(0);
+   let smooth=0,seed=1939;
+   function noise(){seed=(Math.imul(seed,1664525)+1013904223)>>>0;return seed/2147483648-1}
+   for(let i=0;i<samples.length;i++){
+    const t=i/rate,n=noise();smooth=.82*smooth+.18*n;
+    const flutter=.75+.16*Math.sin(2*Math.PI*.37*t)+.09*Math.sin(2*Math.PI*.073*t);
+    samples[i]=.16*smooth*flutter+.035*n+.035*Math.sin(2*Math.PI*120*t);
+   }
+   function tone(at,length,frequency,amplitude){
+    const start=Math.floor(at*rate),count=Math.floor(length*rate);
+    for(let k=0;k<count&&start+k<samples.length;k++){const t=k/rate,env=Math.min(1,t/.008,(length-t)/.012);samples[start+k]+=amplitude*Math.max(0,env)*Math.sin(2*Math.PI*frequency*t)}
+   }
+   function morse(at,pattern){for(const symbol of pattern){if(symbol===' '){at+=.20;continue}const length=symbol==='-'?.21:.075;tone(at,length,690,.20);at+=length+.08}}
+   const patterns=['-.-. --.-','.-. -','.- -...','...- .-','-.. .','--. .-'];
+   for(let at=1+Math.random()*3;at<duration-5;at+=8+Math.random()*13)morse(at,patterns[Math.floor(Math.random()*patterns.length)]);
+   const taps=[];for(let at=4+Math.random()*4;at<duration-5;at+=9+Math.random()*16){let t=at;for(let n=0,count=3+Math.floor(Math.random()*7);n<count;n++){taps.push(t);t+=.11+Math.random()*.28}}
+   for(const at of taps){
+    const start=Math.floor(at*rate),count=Math.floor(.085*rate);
+    for(let k=0;k<count;k++){const t=k/rate;samples[start+k]+=.27*noise()*Math.exp(-t*65)+.09*Math.sin(2*Math.PI*1250*t)*Math.exp(-t*85)}
+   }
+   const fade=Math.floor(rate*.035);for(let i=0;i<fade;i++){samples[i]*=i/fade;samples[samples.length-1-i]*=i/fade}
+   source=current.createBufferSource();source.buffer=buffer;source.loop=true;
+   const high=current.createBiquadFilter(),low=current.createBiquadFilter();high.type='highpass';high.frequency.value=100;low.type='lowpass';low.frequency.value=3200;
+   gain=current.createGain();gain.gain.value=0;source.connect(high);high.connect(low);low.connect(gain);gain.connect(current.destination);source.start();
+   await current.resume();
+   if(token!==generation)return;
+   if(!enabled||blocked()||current.state!=='running'){stop('Paused · audio unavailable or interrupted.');return}
+   starting=false;active=true;unlocked=true;updateVolume();paint('On · wireless room sound and randomized signals; TOBS takes priority.');scheduleVoice(true);
+  }catch{if(token===generation)stop('On · sound starts after a click or tap when available.')}
+ }
+ updateVolume();
+ function reconcile(){
+  if(!enabled){if(active||starting)stop('Off · your preference is saved.');else paint('Off · your preference is saved.');return}
+  if(blocked()){const msg=radioPower||!wrap.hidden?'On · paused while TOBS has priority.':'On · paused outside the active Operations page.';if(active||starting)stop(msg);else paint(msg);return}
+  if(active||starting||unsupported)return;
+  if(!unlocked){paint('On · sound starts after your first click or tap.');return}
+  void start();
+ }
+ toggle.addEventListener('click',()=>{enabled=!enabled;try{localStorage.setItem(prefKey,enabled?'on':'off')}catch{}if(enabled)unlocked=true;reconcile()});
+ volume.addEventListener('input',()=>{updateVolume();if(voiceAudio)voiceAudio.volume=Number(volume.value)/100*.24;try{localStorage.setItem(key,volume.value)}catch{}});
+ function gesture(e){if(!e.isTrusted||e.target===toggle||e.target.closest?.('#tobsRadioLaunch'))return;if(enabled&&!blocked()&&!active&&!starting){unlocked=true;void start()}}
+ document.addEventListener('click',gesture);document.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' ')gesture(e)});
+ new MutationObserver(()=>{if(!wrap.hidden)radioSeen=true;reconcile()}).observe(wrap,{attributes:true,attributeFilter:['hidden']});
+ const panel=document.getElementById('wrAmbiance');function syncPanel(){panel.hidden=!nav.classList.contains('active');reconcile()}new MutationObserver(syncPanel).observe(nav,{attributes:true,attributeFilter:['class']});
+ frame.addEventListener('load',()=>{if(radioSeen){radioPower=true;reconcile()}frame.contentWindow?.postMessage({type:'warroom-ambiance-query'},origin)});
+ window.addEventListener('message',e=>{if(e.origin!==origin||e.source!==frame.contentWindow||e.data?.type!=='warroom-ambiance-radio-power'||typeof e.data.power!=='boolean')return;radioPower=e.data.power;reconcile()});
+ document.addEventListener('visibilitychange',reconcile);
+ window.addEventListener('pagehide',()=>stop());
+ window.addEventListener('pageshow',reconcile);
+ syncPanel();
+
+})();
+</script>
+<script id="wrMobileLayout24D">
+(()=>{const mq=window.matchMedia('(max-width:820px)'),main=document.getElementById('generator'),steam=main?.querySelector(':scope > .steam-sync-home'),consolePanel=main?.querySelector(':scope > .generator-console'),parameters=main?.querySelector(':scope > .command-panel');if(!main||!steam||!consolePanel||!parameters)return;
+function layout(){if(mq.matches){if(main.firstElementChild!==consolePanel)main.prepend(consolePanel);if(consolePanel.nextElementSibling!==parameters)consolePanel.after(parameters)}else{if(main.firstElementChild!==steam)main.prepend(steam);if(steam.nextElementSibling!==consolePanel)steam.after(consolePanel)}}
+layout();if(mq.addEventListener)mq.addEventListener('change',layout);else mq.addListener(layout);
+})();
+</script>
+</body></html>
